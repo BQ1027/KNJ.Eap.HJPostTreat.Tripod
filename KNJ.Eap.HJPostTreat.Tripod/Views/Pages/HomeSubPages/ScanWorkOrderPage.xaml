@@ -1,0 +1,261 @@
+﻿<UserControl x:Class="KNJ.Eap.HJPostTreat.Tripod.Views.Pages.HomeSubPages.ScanWorkOrderPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:KNJ.Eap.HJPostTreat.Tripod.Views.Pages.HomeSubPages"
+             xmlns:converters="clr-namespace:KNJ.Eap.HJPostTreat.Tripod.Converters"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             mc:Ignorable="d"
+             d:DesignHeight="810"
+             d:DesignWidth="1660">
+    <UserControl.Resources>
+        <converters:RadioButtonCheckedConverter x:Key="RadioButtonCheckedConverter" />
+        <converters:InverseBoolConverter x:Key="InverseBoolConverter" />
+    </UserControl.Resources>
+    <!-- 扫码工单页面 -->
+    <Grid IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBoolConverter}}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="500" />
+            <!-- 左侧：扫码区域 -->
+            <ColumnDefinition Width="*" />
+            <!-- 右侧：服务器参数区域 -->
+        </Grid.ColumnDefinitions>
+
+        <!-- ========== 左侧：扫码区域 ========== -->
+        <Border Grid.Column="0"
+                Background="White"
+                BorderBrush="#DDDDDD"
+                BorderThickness="0,0,1,0"
+                Padding="20">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <!-- 输入区域 -->
+                    <RowDefinition Height="*" />
+                    <!-- 按钮区域 -->
+                </Grid.RowDefinitions>
+
+                <!-- 输入区域 -->
+                <StackPanel Grid.Row="0">
+                    <!-- 标题 -->
+                    <TextBlock Text="掃碼識別"
+                               FontSize="26"
+                               FontWeight="Bold"
+                               Foreground="#333333"
+                               Margin="0,0,0,12" />
+
+                    <!-- 條碼掃描 -->
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0"
+                                   Text="條碼掃描"
+                                   FontSize="22"
+                                   Foreground="#666666"
+                                   VerticalAlignment="Center" />
+
+                        <TextBox Grid.Column="1"
+                                 x:Name="txtScanRegion"
+                                 FontSize="20"
+                                 Padding="12"
+                                 BorderBrush="#CCCCCC"
+                                 BorderThickness="1"
+                                 VerticalContentAlignment="Center"
+                                 InputMethod.PreferredImeState="Off"
+                                 PreviewKeyDown="ScanRegion_PreviewKeyDown" />
+                    </Grid>
+
+                    <!-- 工單批號/追溯碼/載具碼 -->
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0"
+                                   Text="工單批號/追溯碼/載具碼"
+                                   FontSize="16"
+                                   Foreground="#666666"
+                                   VerticalAlignment="Center"
+                                   TextWrapping="Wrap" />
+
+                        <TextBox Grid.Column="1"
+                                 Text="{Binding WorkOrderNo}"
+                                 FontSize="20"
+                                 Padding="12"
+                                 BorderBrush="#CCCCCC"
+                                 BorderThickness="1"
+                                 VerticalContentAlignment="Center"
+                                 IsReadOnly="True"
+                                 Background="#F5F5F5" />
+                    </Grid>
+
+                    <!-- 人員工號 -->
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0"
+                                   Text="人員工號"
+                                   FontSize="22"
+                                   Foreground="#666666"
+                                   VerticalAlignment="Center" />
+
+                        <TextBox Grid.Column="1"
+                                 Text="{Binding EmployeeId}"
+                                 FontSize="20"
+                                 Padding="12"
+                                 BorderBrush="#CCCCCC"
+                                 BorderThickness="1"
+                                 VerticalContentAlignment="Center"
+                                 IsReadOnly="True"
+                                 Background="#F5F5F5" />
+                    </Grid>
+
+                    <!-- 生产类型 -->
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="130" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0"
+                                   Text="生產類別"
+                                   FontSize="22"
+                                   Foreground="#666666"
+                                   VerticalAlignment="Center" />
+
+                        <StackPanel Grid.Column="1"
+                                    Orientation="Horizontal">
+                            <RadioButton Content="正常板"
+                                         IsChecked="{Binding ProductionType, Converter={StaticResource RadioButtonCheckedConverter}, ConverterParameter=Normal}"
+                                         FontSize="20"
+                                         Margin="0,0,20,0"
+                                         VerticalAlignment="Center" />
+                            <RadioButton Content="重工板"
+                                         IsChecked="{Binding ProductionType, Converter={StaticResource RadioButtonCheckedConverter}, ConverterParameter=Rework}"
+                                         FontSize="20"
+                                         VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+
+                <!-- 底部按钮区域 -->
+                <StackPanel Grid.Row="1"
+                            Margin="0,10,0,0">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <!-- 确定按钮 -->
+                        <Button Grid.Column="0"
+                                Content="確定"
+                                Background="#2196F3"
+                                Foreground="White"
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Height="100"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Margin="0,0,5,0"
+                                Command="{Binding ConfirmCommand}" />
+
+                        <!-- 清除按钮 -->
+                        <Button Grid.Column="1"
+                                Content="清除"
+                                Background="OrangeRed"
+                                Foreground="White"
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Height="100"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Margin="5,0,0,0"
+                                Command="{Binding ClearCommand}" />
+                    </Grid>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- ========== 右侧：工单参数区域 ========== -->
+        <Border Grid.Column="1"
+                Background="#F9F9F9"
+                Padding="20">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <!-- 标题 -->
+                <Grid Grid.Row="0"
+                      Margin="0,0,0,20">
+                    <TextBlock Text="工單參數"
+                               FontSize="28"
+                               FontWeight="Bold"
+                               Foreground="#333333"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Left" />
+                </Grid>
+
+                <!-- 工单参数 -->
+                <Border Grid.Row="1"
+                        Background="White"
+                        BorderBrush="#DDDDDD"
+                        BorderThickness="1"
+                        CornerRadius="4"
+                        Padding="24"
+                        VerticalAlignment="Top">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="150" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="60" />
+                            <ColumnDefinition Width="150" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="18" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="18" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="18" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <!-- 第1行: 料號 / 層別 -->
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="料號" FontSize="22" Foreground="#666666" VerticalAlignment="Center" />
+                        <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding MatNo}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+                        <TextBlock Grid.Row="0" Grid.Column="3" Text="層別" FontSize="22" Foreground="#666666" VerticalAlignment="Center" Margin="20,0,0,0" />
+                        <TextBox Grid.Row="0" Grid.Column="4" Text="{Binding Layer}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+
+                        <!-- 第2行: 批號 / 線速 -->
+                        <TextBlock Grid.Row="2" Grid.Column="0" Text="批號" FontSize="22" Foreground="#666666" VerticalAlignment="Center" />
+                        <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding LotNoList}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+                        <TextBlock Grid.Row="2" Grid.Column="3" Text="線速" FontSize="22" Foreground="#666666" VerticalAlignment="Center" Margin="20,0,0,0" />
+                        <TextBox Grid.Row="2" Grid.Column="4" Text="{Binding LineSpeed}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+
+                        <!-- 第3行: 板長 / 板寬 -->
+                        <TextBlock Grid.Row="4" Grid.Column="0" Text="板長" FontSize="22" Foreground="#666666" VerticalAlignment="Center" />
+                        <TextBox Grid.Row="4" Grid.Column="1" Text="{Binding BoardLength}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+                        <TextBlock Grid.Row="4" Grid.Column="3" Text="板寬" FontSize="22" Foreground="#666666" VerticalAlignment="Center" Margin="20,0,0,0" />
+                        <TextBox Grid.Row="4" Grid.Column="4" Text="{Binding BoardWidth}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+
+                        <!-- 第4行: 板厚 -->
+                        <TextBlock Grid.Row="6" Grid.Column="0" Text="板厚" FontSize="22" Foreground="#666666" VerticalAlignment="Center" />
+                        <TextBox Grid.Row="6" Grid.Column="1" Text="{Binding BoardThickness}" FontSize="22" Padding="12" BorderBrush="#CCCCCC" BorderThickness="1" IsReadOnly="True" Background="#F5F5F5" />
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

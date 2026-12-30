@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PLC-CONFIG xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PLC-TYPES>
+    <PLC-TYPE PLCId="Etching" Desc="蝕刻去膜" PLCNo="0" Enable="Y" IP="192.168.1.178" Port="502" AddressOffset="Y" Protocol="Modbus" RulePath="BCNet" />
+    <PLC-TYPE PLCId="Develop"  Desc="顯影" PLCNo="1" Enable="Y" IP="10.6.28.119" Port="502" AddressOffset="Y" Protocol="Modbus" RulePath="BCNet" />
+  </PLC-TYPES>
+  <PLC-VALUES>
+    <PLC-VALUE No="0" Code="D0200" Tag="" DataType="Int32" Desc="蚀刻产量" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="1" Code="D0300" Tag="Strip_PunchCount" DataType="Int16" Desc="去膜沖板塊數" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="2" Code="D0305" Tag="Etch_Status" DataType="Int16" Desc="设备状态" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="3" Code="D0570" Tag="" DataType="Int16" Desc="蚀刻一下喷淋压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="4" Code="D0571" Tag="" DataType="Int16" Desc="蚀刻二上喷淋压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="5" Code="D0572" Tag="" DataType="Int16" Desc="蚀刻一上喷淋压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="6" Code="D0573" Tag="" DataType="Int16" Desc="蚀刻二下喷淋压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="7" Code="D0574" Tag="" DataType="Int16" Desc="退膜一压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="8" Code="D0575" Tag="" DataType="Int16" Desc="退膜二压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="9" Code="D0576" Tag="" DataType="Int16" Desc="退膜三压力(手动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="10" Code="D0820" Tag="Etch1_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻一下喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="11" Code="D0822" Tag="Etch2_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻二上喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="12" Code="D0824" Tag="Etch1_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻一上喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="13" Code="D0826" Tag="Etch2_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻二下喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="14" Code="D0828" Tag="" DataType="Int16" Desc="退膜一压力(自动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="15" Code="D0830" Tag="" DataType="Int16" Desc="退膜二压力(自动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="16" Code="D0832" Tag="" DataType="Int16" Desc="退膜三压力(自动)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-VALUE No="17" Code="D0834" Tag="Etch3_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻三上喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="18" Code="D0836" Tag="Etch3_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻三下喷淋压力(自动)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="19" Code="D1600" Tag="Strip_AreaCount" DataType="Int16" Desc="去膜面積計數" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-VALUE No="0" Code="D0300" Tag="" DataType="Int16" Desc="显影添加冲板块数(实际)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="1" Code="D0300" Tag="Develop_PunchCount" DataType="Int16" Desc="顯影沖板塊數" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="2" Code="D0301" Tag="" DataType="Int16" Desc="显影除泡添加冲板块数(实际)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="3" Code="D0570" Tag="" DataType="Int16" Desc="显影上喷淋压力(手动)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="4" Code="D0571" Tag="" DataType="Int16" Desc="显影下喷淋压力(手动)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="5" Code="D0600" Tag="" DataType="Int32" Desc="显影添加面积计数(实际)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-VALUE No="6" Code="D0600" Tag="Develop_AreaCount" DataType="Int16" Desc="顯影面積計數" PLCNo="1" Enable="Y" Scale="100" />
+    <PLC-VALUE No="7" Code="D0820" Tag="DevelopA_Spray Pressure" DataType="Int16" Desc="显影上喷淋压力(自动)" PLCNo="1" Enable="Y" Scale="100" />
+    <PLC-VALUE No="8" Code="D0822" Tag="DevelopB_Spray Pressure" DataType="Int16" Desc="显影下喷淋压力(自动)" PLCNo="1" Enable="Y" Scale="100" />
+  </PLC-VALUES>
+  <PLC-SETTINGS>
+    <PLC-SETTING No="0" Code="D0254" Tag="HCL_AddFrequency" DataType="Int16" Desc="鹽酸添加頻率" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="1" Code="D0260" Tag="Strip_PunchCount" DataType="Int16" Desc="去膜沖板塊數" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="2" Code="D0261" Tag="Strip_AddTime" DataType="Int16" Desc="去膜添加時間" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="3" Code="D0370" Tag="Strip_AreaCount" DataType="Int16" Desc="去膜面積計數" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="4" Code="D0504" Tag="Oxidant_AddFrequency" DataType="Int16" Desc="氧化劑添加頻率" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="5" Code="D0840" Tag="Etch1_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻一下喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="6" Code="D0841" Tag="Etch2_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻二上喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="7" Code="D0842" Tag="Etch1_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻一上喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="8" Code="D0843" Tag="Etch2_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻二下喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="9" Code="D0844" Tag="" DataType="Int16" Desc="退膜一压力(自动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="10" Code="D0845" Tag="" DataType="Int16" Desc="退膜二压力(自动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="11" Code="D0846" Tag="" DataType="Int16" Desc="退膜三压力(自动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="12" Code="D0847" Tag="Etch3_Upper_Spray Pressure" DataType="Int16" Desc="蚀刻三上喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="13" Code="D0848" Tag="Etch3_Lower_Spray Pressure" DataType="Int16" Desc="蚀刻三下喷淋压力(自动设置)" PLCNo="0" Enable="Y" Scale="100" />
+    <PLC-SETTING No="14" Code="D1103" Tag="HCL_AddTime" DataType="Int16" Desc="鹽酸添加時間" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="15" Code="D1109" Tag="Oxidant_AddTime" DataType="Int16" Desc="氧化劑添加時間" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="16" Code="D1115" Tag="H2O_AddTime" DataType="Int16" Desc="清水添加時間" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="17" Code="D3300" Tag="" DataType="Int16" Desc="蚀刻一下喷淋压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="18" Code="D3301" Tag="" DataType="Int16" Desc="蚀刻二上喷淋压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="19" Code="D3302" Tag="" DataType="Int16" Desc="蚀刻一上喷淋压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="20" Code="D3303" Tag="" DataType="Int16" Desc="蚀刻二下喷淋压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="21" Code="D3304" Tag="" DataType="Int16" Desc="退膜一压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="22" Code="D3305" Tag="" DataType="Int16" Desc="退膜二压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="23" Code="D3306" Tag="" DataType="Int16" Desc="退膜三压力(手动设置)" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="24" Code="M0106" Tag="HCL_ManualAdd" DataType="Bit" Desc="鹽酸手動添加" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="25" Code="M0110" Tag="H2O_ManualAdd" DataType="Bit" Desc="清水手動添加" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="26" Code="M0561" Tag="HCL_AutoAdd" DataType="Bit" Desc="鹽酸自動添加" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="27" Code="M0563" Tag="H2O_AutoAdd" DataType="Bit" Desc="清水自動添加" PLCNo="0" Enable="Y" Scale="1" />
+    <PLC-SETTING No="0" Code="D0260" Tag="" DataType="Int16" Desc="显影添加冲板块数(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="1" Code="D0260" Tag="Develop_PunchCount" DataType="Int16" Desc="顯影沖板塊數" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="2" Code="D0261" Tag="Develop_AddTime" DataType="Int16" Desc="顯影添加時間" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="3" Code="D0262" Tag="" DataType="Int16" Desc="显影除泡添加冲板块数(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="4" Code="D0356" Tag="" DataType="Int32" Desc="单板面积(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="5" Code="D0360" Tag="Board Length" DataType="Int16" Desc="单板面积长度(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="6" Code="D0362" Tag="Board Width" DataType="Int16" Desc="单板面积宽度(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="7" Code="D0370" Tag="" DataType="Int32" Desc="显影添加面积计数(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="8" Code="D0370" Tag="Develop_AreaCount" DataType="Int16" Desc="顯影面積計數" PLCNo="1" Enable="Y" Scale="100" />
+    <PLC-SETTING No="9" Code="D0410" Tag="Front_Copper Content" DataType="Int16" Desc="正面残铜率(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="10" Code="D0412" Tag="Back_Copper Content " DataType="Int16" Desc="反面残铜率(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="11" Code="D0581" Tag="" DataType="Int32" Desc="板长(设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="12" Code="D0840" Tag="DevelopA_Spray Pressure" DataType="Int16" Desc="显影上喷淋压力(自动设置)" PLCNo="1" Enable="Y" Scale="100" />
+    <PLC-SETTING No="13" Code="D0841" Tag="DevelopB_Spray Pressure" DataType="Int16" Desc="显影下喷淋压力(自动设置)" PLCNo="1" Enable="Y" Scale="100" />
+    <PLC-SETTING No="14" Code="D3300" Tag="" DataType="Int16" Desc="显影上喷淋压力(手动设置)" PLCNo="1" Enable="Y" Scale="1" />
+    <PLC-SETTING No="15" Code="D3301" Tag="" DataType="Int16" Desc="显影下喷淋压力(手动设置)" PLCNo="1" Enable="Y" Scale="1" />
+  </PLC-SETTINGS>
+  <PLC-IOS>
+    <PLC-IO No="0" Code="X0" Tag="Sensor_1_In" Desc="蝕刻段入板信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="1" Code="Y0" Tag="" Desc="蝕刻輸送" PLCNo="0" Enable="Y" />
+    <PLC-IO No="2" Code="X1" Tag="" Desc="緊急停止" PLCNo="0" Enable="Y" />
+    <PLC-IO No="3" Code="Y1" Tag="" Desc="退膜輸送" PLCNo="0" Enable="Y" />
+    <PLC-IO No="4" Code="X2" Tag="" Desc="輸送變頻器故障" PLCNo="0" Enable="Y" />
+    <PLC-IO No="5" Code="X3" Tag="" Desc="電機過載" PLCNo="0" Enable="Y" />
+    <PLC-IO No="6" Code="X4" Tag="" Desc="蝕刻測距信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="7" Code="Y4" Tag="" Desc="運行時間累計" PLCNo="0" Enable="Y" />
+    <PLC-IO No="8" Code="X5" Tag="" Desc="退膜段測距信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="9" Code="Y5" Tag="Lamp_Red" Desc="電箱三色燈(紅)" PLCNo="0" Enable="Y" />
+    <PLC-IO No="10" Code="X6" Tag="" Desc="面板啟動按鈕" PLCNo="0" Enable="Y" />
+    <PLC-IO No="11" Code="Y6" Tag="Lamp_Yellow" Desc="電箱三色燈(黃)" PLCNo="0" Enable="Y" />
+    <PLC-IO No="12" Code="X7" Tag="" Desc="面板停止按鈕" PLCNo="0" Enable="Y" />
+    <PLC-IO No="13" Code="Y7" Tag="" Desc="蜂鳴器" PLCNo="0" Enable="Y" />
+    <PLC-IO No="14" Code="X10" Tag="" Desc="蝕刻及退膜變頻器故障" PLCNo="0" Enable="Y" />
+    <PLC-IO No="15" Code="Y10" Tag="" Desc="面板組合按鈕燈" PLCNo="0" Enable="Y" />
+    <PLC-IO No="16" Code="X11" Tag="" Desc="蝕刻一A&amp;B及循環，蝕刻二A&amp;B過濾器蓋" PLCNo="0" Enable="Y" />
+    <PLC-IO No="17" Code="Y11" Tag="" Desc="補償蝕刻" PLCNo="0" Enable="Y" />
+    <PLC-IO No="18" Code="X12" Tag="" Desc="回收，溢流水洗1-3過濾器蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="19" Code="Y12" Tag="" Desc="蝕刻一搖擺A" PLCNo="0" Enable="Y" />
+    <PLC-IO No="20" Code="X13" Tag="" Desc="退膜三，新液洗過濾器蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="21" Code="Y13" Tag="" Desc="蝕刻一搖擺B" PLCNo="0" Enable="Y" />
+    <PLC-IO No="22" Code="X14" Tag="" Desc="止水洗，溢流水洗4-6過濾器蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="23" Code="Y14" Tag="" Desc="蝕刻循環" PLCNo="0" Enable="Y" />
+    <PLC-IO No="24" Code="X15" Tag="" Desc="酸洗，溢流水洗7&amp;8過濾器蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="25" Code="Y15" Tag="" Desc="蝕刻二搖擺A" PLCNo="0" Enable="Y" />
+    <PLC-IO No="26" Code="X16" Tag="" Desc="蝕刻1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="27" Code="Y16" Tag="" Desc="蝕刻二搖擺B" PLCNo="0" Enable="Y" />
+    <PLC-IO No="28" Code="X17" Tag="" Desc="蝕刻2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="29" Code="Y17" Tag="" Desc="回收" PLCNo="0" Enable="Y" />
+    <PLC-IO No="30" Code="X20" Tag="RecycWash_H_Liquid" Desc="回收水洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="31" Code="Y20" Tag="" Desc="溢流水洗1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="32" Code="X21" Tag="RecycWash_L_Liquid" Desc="回收水洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="33" Code="Y21" Tag="" Desc="溢流水洗2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="34" Code="X22" Tag="Etch_OverFlow1-3Wash_L_Liquid" Desc="蝕刻去膜段溢流水洗1-3" PLCNo="0" Enable="Y" />
+    <PLC-IO No="35" Code="Y22" Tag="" Desc="溢流水洗3" PLCNo="0" Enable="Y" />
+    <PLC-IO No="36" Code="X23" Tag="Strip1_L_Liquid" Desc="退膜1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="37" Code="Y23" Tag="" Desc="退膜一分離" PLCNo="0" Enable="Y" />
+    <PLC-IO No="38" Code="X24" Tag="Strip2_L_Liquid" Desc="退膜2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="39" Code="Y24" Tag="" Desc="退膜二分離" PLCNo="0" Enable="Y" />
+    <PLC-IO No="40" Code="X25" Tag="Strip3_L_Liquid" Desc="退膜3" PLCNo="0" Enable="Y" />
+    <PLC-IO No="41" Code="Y25" Tag="" Desc="退膜三分離" PLCNo="0" Enable="Y" />
+    <PLC-IO No="42" Code="X26" Tag="Strip1_LL_Liquid" Desc="退膜1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="43" Code="Y26" Tag="" Desc="新液洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="44" Code="X27" Tag="Strip2_LL_Liquid" Desc="退膜2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="45" Code="Y27" Tag="" Desc="止水洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="46" Code="X30" Tag="Strip3_LL_Liquid" Desc="退膜3" PLCNo="0" Enable="Y" />
+    <PLC-IO No="47" Code="Y30" Tag="" Desc="溢流水洗4" PLCNo="0" Enable="Y" />
+    <PLC-IO No="48" Code="X31" Tag="Strip_NewLiqWash_LL_Liquid" Desc="去膜新液洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="49" Code="Y31" Tag="" Desc="溢流水洗5" PLCNo="0" Enable="Y" />
+    <PLC-IO No="50" Code="X32" Tag="Strip_StopWtr_H_Liquid" Desc="去膜止水洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="51" Code="Y32" Tag="" Desc="溢流水洗6" PLCNo="0" Enable="Y" />
+    <PLC-IO No="52" Code="X33" Tag="Strip_StopWtr_L_Liquid" Desc="去膜止水洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="53" Code="Y33" Tag="" Desc="酸洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="54" Code="X34" Tag="Etch_OverFlow4-6Wash_L_Liquid" Desc="蝕刻去膜段溢流水洗4-6" PLCNo="0" Enable="Y" />
+    <PLC-IO No="55" Code="Y34" Tag="" Desc="溢流水洗7" PLCNo="0" Enable="Y" />
+    <PLC-IO No="56" Code="X35" Tag="Acid_L_Liquid" Desc="酸洗" PLCNo="0" Enable="Y" />
+    <PLC-IO No="57" Code="Y35" Tag="" Desc="溢流水洗8" PLCNo="0" Enable="Y" />
+    <PLC-IO No="58" Code="X36" Tag="Etch_OverFlow7Wash_L_Liquid" Desc="蝕刻去膜段溢流水洗7" PLCNo="0" Enable="Y" />
+    <PLC-IO No="59" Code="Y36" Tag="" Desc="強風吹乾1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="60" Code="X37" Tag="" Desc="蝕刻去膜段溢流水洗8" PLCNo="0" Enable="Y" />
+    <PLC-IO No="61" Code="Y37" Tag="" Desc="強風吹乾2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="62" Code="X40" Tag="" Desc="補償蝕刻頂門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="63" Code="Y40" Tag="" Desc="熱風吹乾" PLCNo="0" Enable="Y" />
+    <PLC-IO No="64" Code="X41" Tag="" Desc="蝕刻一側門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="65" Code="Y41" Tag="" Desc="風刀趕水" PLCNo="0" Enable="Y" />
+    <PLC-IO No="66" Code="X42" Tag="" Desc="蝕刻二側門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="67" Code="Y42" Tag="" Desc="鹽酸添加" PLCNo="0" Enable="Y" />
+    <PLC-IO No="68" Code="X43" Tag="" Desc="退膜一頂門或側門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="69" Code="Y43" Tag="" Desc="氧化劑添加" PLCNo="0" Enable="Y" />
+    <PLC-IO No="70" Code="X44" Tag="" Desc="退膜二頂門或側門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="71" Code="Y44" Tag="" Desc="蝕刻一加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="72" Code="X45" Tag="" Desc="退膜三頂門或側門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="73" Code="Y45" Tag="" Desc="蝕刻二加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="74" Code="X46" Tag="" Desc="新液洗頂門蓋開" PLCNo="0" Enable="Y" />
+    <PLC-IO No="75" Code="Y46" Tag="" Desc="退膜一加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="76" Code="X47" Tag="" Desc="蝕刻一冷卻信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="77" Code="Y47" Tag="" Desc="退膜二加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="78" Code="X50" Tag="" Desc="蝕刻二冷卻信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="79" Code="Y50" Tag="" Desc="退膜三加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="80" Code="X51" Tag="" Desc="退膜一冷卻信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="81" Code="Y51" Tag="" Desc="新液洗加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="82" Code="X52" Tag="" Desc="退膜二冷卻信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="83" Code="Y52" Tag="" Desc="溢流水洗8加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="84" Code="X53" Tag="" Desc="退膜三冷卻信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="85" Code="Y53" Tag="" Desc="熱風吹乾加熱" PLCNo="0" Enable="Y" />
+    <PLC-IO No="86" Code="X54" Tag="" Desc="蝕刻一過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="87" Code="Y54" Tag="" Desc="蝕刻照明" PLCNo="0" Enable="Y" />
+    <PLC-IO No="88" Code="X55" Tag="" Desc="蝕刻二過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="89" Code="Y55" Tag="" Desc="蝕刻檢查照明" PLCNo="0" Enable="Y" />
+    <PLC-IO No="90" Code="X56" Tag="" Desc="退膜一過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="91" Code="Y56" Tag="" Desc="蝕刻排藥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="92" Code="X57" Tag="" Desc="退膜二過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="93" Code="Y57" Tag="" Desc="退膜添加" PLCNo="0" Enable="Y" />
+    <PLC-IO No="94" Code="X60" Tag="" Desc="退膜三過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="95" Code="Y60" Tag="" Desc="退膜除泡添加" PLCNo="0" Enable="Y" />
+    <PLC-IO No="96" Code="X61" Tag="" Desc="新液洗過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="97" Code="Y61" Tag="" Desc="蝕刻一上噴淋" PLCNo="0" Enable="Y" />
+    <PLC-IO No="98" Code="X62" Tag="" Desc="溢流水洗8過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="99" Code="Y62" Tag="" Desc="蝕刻一下噴淋" PLCNo="0" Enable="Y" />
+    <PLC-IO No="100" Code="X63" Tag="" Desc="熱風吹乾過熱保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="101" Code="Y63" Tag="" Desc="蝕刻二上噴淋" PLCNo="0" Enable="Y" />
+    <PLC-IO No="102" Code="X64" Tag="" Desc="蝕刻一低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="103" Code="Y64" Tag="" Desc="蝕刻二下噴淋" PLCNo="0" Enable="Y" />
+    <PLC-IO No="104" Code="X65" Tag="" Desc="蝕刻二低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="105" Code="Y65" Tag="" Desc="退膜一" PLCNo="0" Enable="Y" />
+    <PLC-IO No="106" Code="X66" Tag="" Desc="退膜一低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="107" Code="Y66" Tag="" Desc="退膜二" PLCNo="0" Enable="Y" />
+    <PLC-IO No="108" Code="X67" Tag="" Desc="退膜二低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="109" Code="Y67" Tag="" Desc="退膜三" PLCNo="0" Enable="Y" />
+    <PLC-IO No="110" Code="X70" Tag="" Desc="退膜三低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="111" Code="Y70" Tag="" Desc="收板機聯機信號1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="112" Code="X71" Tag="" Desc="新液洗低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="113" Code="Y71" Tag="" Desc="收板機聯機信號2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="114" Code="X72" Tag="" Desc="溢流水洗8低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="115" Code="X73" Tag="" Desc="熱風吹乾低溫信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="116" Code="X74" Tag="" Desc="蝕刻一加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="117" Code="X75" Tag="" Desc="蝕刻二加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="118" Code="X76" Tag="" Desc="退膜一加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="119" Code="X77" Tag="" Desc="退膜二加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="120" Code="X100" Tag="" Desc="退膜三加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="121" Code="Y100" Tag="" Desc="蝕刻一冷卻閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="122" Code="X101" Tag="" Desc="新液洗加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="123" Code="Y101" Tag="" Desc="蝕刻二冷卻閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="124" Code="X102" Tag="" Desc="溢流水洗8加熱漏電保護信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="125" Code="Y102" Tag="" Desc="退膜一冷卻閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="126" Code="X103" Tag="Sensor_1_Out" Desc="蝕刻段出板信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="127" Code="Y103" Tag="" Desc="退膜二冷卻閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="128" Code="X104" Tag="Sensor_2_In" Desc="退膜段入板信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="129" Code="Y104" Tag="" Desc="退膜三冷卻閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="130" Code="X105" Tag="" Desc="補償蝕刻測板長信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="131" Code="Y105" Tag="" Desc="清水閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="132" Code="X106" Tag="Sensor_2_Out" Desc="退膜段出板信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="133" Code="Y106" Tag="" Desc="D.I水閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="134" Code="X107" Tag="" Desc="鹽酸添加接觸器1異常" PLCNo="0" Enable="Y" />
+    <PLC-IO No="135" Code="Y107" Tag="" Desc="吸水轆噴灑閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="136" Code="X110" Tag="" Desc="鹽酸添加接觸器2異常" PLCNo="0" Enable="Y" />
+    <PLC-IO No="137" Code="Y110" Tag="" Desc="止水洗補充閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="138" Code="X111" Tag="" Desc="氧化劑添加接觸器1異常" PLCNo="0" Enable="Y" />
+    <PLC-IO No="139" Code="Y111" Tag="" Desc="回收補充閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="140" Code="X112" Tag="" Desc="氧化劑添加接觸器2異常" PLCNo="0" Enable="Y" />
+    <PLC-IO No="141" Code="Y112" Tag="" Desc="鹽酸添加補充閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="142" Code="X113" Tag="" Desc="乾板前D.I水流量異常信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="143" Code="Y113" Tag="" Desc="氧化劑添加補充閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="144" Code="X114" Tag="" Desc="比重添加信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="145" Code="Y114" Tag="" Desc="蝕刻水添加氣動閥" PLCNo="0" Enable="Y" />
+    <PLC-IO No="146" Code="X115" Tag="" Desc="鹽酸添加信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="147" Code="Y115" Tag="" Desc="補償蝕刻氣動閥1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="148" Code="X116" Tag="" Desc="氧化劑添加信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="149" Code="Y116" Tag="" Desc="補償蝕刻氣動閥2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="150" Code="X117" Tag="" Desc="控制器異常報警信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="151" Code="Y117" Tag="" Desc="補償蝕刻氣動閥3" PLCNo="0" Enable="Y" />
+    <PLC-IO No="152" Code="X120" Tag="" Desc="熱風吹乾風機異常信號" PLCNo="0" Enable="Y" />
+    <PLC-IO No="153" Code="Y120" Tag="" Desc="補償蝕刻氣動閥4" PLCNo="0" Enable="Y" />
+    <PLC-IO No="154" Code="X121" Tag="" Desc="蝕刻排藥液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="155" Code="Y121" Tag="" Desc="補償蝕刻氣動閥5" PLCNo="0" Enable="Y" />
+    <PLC-IO No="156" Code="X122" Tag="" Desc="退膜添加真空盒液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="157" Code="Y122" Tag="" Desc="補償蝕刻氣動閥6" PLCNo="0" Enable="Y" />
+    <PLC-IO No="158" Code="X123" Tag="" Desc="退膜除泡添加低液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="159" Code="Y123" Tag="" Desc="補償蝕刻氣動閥7" PLCNo="0" Enable="Y" />
+    <PLC-IO No="160" Code="X124" Tag="" Desc="鹽酸添加主槽低液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="161" Code="Y124" Tag="HCL_LL_Liquid" Desc="鹽酸添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="162" Code="X125" Tag="HCL_L_Liquid" Desc="鹽酸添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="163" Code="X126" Tag="HCL_M_Liquid" Desc="鹽酸添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="164" Code="X127" Tag="HCL_H_Liquid" Desc="鹽酸添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="165" Code="X130" Tag="" Desc="鹽酸添加副槽高液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="166" Code="X131" Tag="Oxid_LL_Liquid" Desc="氧化劑添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="167" Code="X132" Tag="Oxid_L_Liquid" Desc="氧化劑添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="168" Code="X133" Tag="Oxid_M_Liquid" Desc="氧化劑添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="169" Code="X134" Tag="Oxid_H_Liquid" Desc="氧化劑添加缸" PLCNo="0" Enable="Y" />
+    <PLC-IO No="170" Code="X135" Tag="" Desc="氧化劑添加副槽高液位" PLCNo="0" Enable="Y" />
+    <PLC-IO No="171" Code="X136" Tag="" Desc="收板機聯機信號1" PLCNo="0" Enable="Y" />
+    <PLC-IO No="172" Code="X137" Tag="" Desc="收板機聯機信號2" PLCNo="0" Enable="Y" />
+	<PLC-IO No="173" Code="X145" Tag="Etch1_LL_Liquid" Desc="蝕刻1" PLCNo="0" Enable="Y" />
+	<PLC-IO No="174" Code="X146" Tag="Etch2_LL_Liquid" Desc="蝕刻2" PLCNo="0" Enable="Y" />
+    <PLC-IO No="0" Code="X0" Tag="Sensor_3_In" Desc="顯影段入板信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="1" Code="X1" Tag="" Desc="緊急停止" PLCNo="1" Enable="Y" />
+    <PLC-IO No="2" Code="X2" Tag="" Desc="輸送變頻器故障" PLCNo="1" Enable="Y" />
+    <PLC-IO No="3" Code="X3" Tag="" Desc="電機過載" PLCNo="1" Enable="Y" />
+    <PLC-IO No="4" Code="X4" Tag="" Desc="面板啟動按鈕" PLCNo="1" Enable="Y" />
+    <PLC-IO No="5" Code="X5" Tag="" Desc="面板停止按鈕" PLCNo="1" Enable="Y" />
+    <PLC-IO No="6" Code="X6" Tag="" Desc="測距信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="7" Code="X7" Tag="" Desc="顯影變頻器故障" PLCNo="1" Enable="Y" />
+    <PLC-IO No="8" Code="X10" Tag="" Desc="顯影A&amp;B,補充顯影過濾器蓋開" PLCNo="1" Enable="Y" />
+    <PLC-IO No="9" Code="X11" Tag="" Desc="止水洗,溢流水洗1-4過濾器蓋開" PLCNo="1" Enable="Y" />
+    <PLC-IO No="10" Code="X12" Tag="Develop_LL_Liquid" Desc="顯影" PLCNo="1" Enable="Y" />
+    <PLC-IO No="11" Code="X13" Tag="Develop_NewLiqWash_LL_Liquid" Desc="顯影新液洗" PLCNo="1" Enable="Y" />
+    <PLC-IO No="12" Code="X14" Tag="Develop_StopWtr_H_Liquid" Desc="顯影止水洗" PLCNo="1" Enable="Y" />
+    <PLC-IO No="13" Code="X15" Tag="Develop_StopWtr_L_Liquid" Desc="顯影止水洗" PLCNo="1" Enable="Y" />
+    <PLC-IO No="14" Code="X16" Tag="Develop_OverFlow1-3Wash_L_Liquid" Desc="顯影溢流水洗1-3" PLCNo="1" Enable="Y" />
+    <PLC-IO No="15" Code="X17" Tag="" Desc="顯影側門蓋開" PLCNo="1" Enable="Y" />
+    <PLC-IO No="16" Code="X20" Tag="" Desc="顯影冷卻信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="17" Code="X21" Tag="" Desc="補充顯影冷卻信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="18" Code="X22" Tag="" Desc="顯影過熱保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="19" Code="X23" Tag="" Desc="補充顯影過熱保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="20" Code="X24" Tag="" Desc="溢流水洗4過熱保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="21" Code="X25" Tag="" Desc="顯影低溫信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="22" Code="X26" Tag="" Desc="補充顯影低溫信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="23" Code="X27" Tag="" Desc="溢流水洗4低溫信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="24" Code="X30" Tag="" Desc="顯影加熱漏電保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="25" Code="X31" Tag="" Desc="補充顯影加熱漏電保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="26" Code="X32" Tag="" Desc="溢流水洗4加熱漏電保護信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="27" Code="X33" Tag="Sensor_3_Out" Desc="顯影段出板信號" PLCNo="1" Enable="Y" />
+    <PLC-IO No="28" Code="X34" Tag="" Desc="顯影添加真空盒液位" PLCNo="1" Enable="Y" />
+    <PLC-IO No="29" Code="X35" Tag="" Desc="顯影除泡添加低液位" PLCNo="1" Enable="Y" />
+    <PLC-IO No="30" Code="X36" Tag="Develop_OverFlow4Wash_LL_Liquid" Desc="顯影溢流水洗4" PLCNo="1" Enable="Y" />
+    <PLC-IO No="31" Code="X37" Tag="" Desc="放板機聯機信號1(輸入)" PLCNo="1" Enable="Y" />
+    <PLC-IO No="32" Code="X40" Tag="" Desc="放板機聯機信號2(輸入)" PLCNo="1" Enable="Y" />
+    <PLC-IO No="33" Code="X41" Tag="" Desc="機組啟動信號" PLCNo="1" Enable="Y" />
+	<PLC-IO No="10" Code="X43" Tag="" Desc="顯影" PLCNo="1" Enable="Y" />
+	<PLC-IO No="10" Code="X44" Tag="" Desc="顯影新液洗" PLCNo="1" Enable="Y" />
+	
+  </PLC-IOS>
+  <PLC-ALARMS>
+    <PLC-ALARM No="0" Code="M0301" Level="1" Desc="緊急停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0302" Level="1" Desc="輸送異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0303" Level="1" Desc="電機過載" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0304" Level="1" Desc="蝕刻及退膜變頻器故障" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0305" Level="1" Desc="蝕刻一A&amp;B及循環,蝕刻二A&amp;B濾蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0306" Level="1" Desc="回收，溢流水洗1-3濾蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0307" Level="1" Desc="退膜3，新液洗濾蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0308" Level="1" Desc="止水洗，溢流水洗4-6濾蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0309" Level="1" Desc="酸洗，溢流水洗7&amp;8濾蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0310" Level="1" Desc="蝕刻一段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0311" Level="1" Desc="蝕刻二段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0312" Level="1" Desc="退膜一段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0313" Level="1" Desc="退膜二段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0314" Level="1" Desc="退膜三段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0315" Level="1" Desc="新液洗段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0316" Level="1" Desc="溢流水洗8段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0317" Level="1" Desc="熱風吹乾段機體超溫" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0318" Level="1" Desc="蝕刻一加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0319" Level="1" Desc="蝕刻二加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0320" Level="1" Desc="退膜一加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0321" Level="1" Desc="退膜二加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0322" Level="1" Desc="退膜三加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0323" Level="1" Desc="新液洗加熱段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0324" Level="1" Desc="溢流水洗8加熱漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0325" Level="1" Desc="熱風吹乾段漏電或MCB開關未開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0326" Level="1" Desc="蝕刻段測速電眼異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0327" Level="1" Desc="蝕刻段機內堵板，顯影輸送停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0328" Level="1" Desc="退膜段測速電眼異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0329" Level="1" Desc="退膜段機內有堵板" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0330" Level="1" Desc="蝕刻一液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0331" Level="1" Desc="蝕刻二液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0332" Level="1" Desc="溢流水洗1-3液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0333" Level="1" Desc="退膜一液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0334" Level="1" Desc="退膜二液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0335" Level="1" Desc="退膜三液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0336" Level="1" Desc="退膜一液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0337" Level="1" Desc="退膜二液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0338" Level="1" Desc="退膜三液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0339" Level="1" Desc="新液洗液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0340" Level="1" Desc="溢流水洗4-6液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0341" Level="1" Desc="酸洗液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0342" Level="1" Desc="溢流水洗7液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0343" Level="1" Desc="溢流水洗8液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0344" Level="1" Desc="補償蝕刻頂門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0345" Level="1" Desc="蝕刻一側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0346" Level="1" Desc="蝕刻二側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0347" Level="1" Desc="退膜一頂門或側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0348" Level="1" Desc="退膜二頂門或側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0349" Level="1" Desc="退膜三頂門或側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0350" Level="1" Desc="新液洗頂門或側門蓋開" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0351" Level="1" Desc="蝕刻一溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0352" Level="1" Desc="蝕刻二溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0353" Level="1" Desc="退膜一溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0354" Level="1" Desc="退膜二溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0355" Level="1" Desc="退膜三溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0356" Level="1" Desc="新液洗溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0357" Level="1" Desc="溢流水洗8溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0358" Level="1" Desc="熱風吹乾溫度異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0359" Level="1" Desc="鹽酸添加接觸器1異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0360" Level="1" Desc="鹽酸添加接觸器2異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0361" Level="1" Desc="氧化劑添加接觸器異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0362" Level="1" Desc="氧化劑添加接觸器異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0363" Level="1" Desc="乾板前DI水流量異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0364" Level="1" Desc="控制器異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0365" Level="1" Desc="熱風吹乾風機異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0366" Level="1" Desc="退膜添加真空盒液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0367" Level="1" Desc="退膜除泡添加液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0368" Level="1" Desc="鹽酸添加主槽液位超高" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0369" Level="1" Desc="氧化劑添加主槽液位超高" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0370" Level="1" Desc="蝕刻段出板電眼異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0371" Level="1" Desc="蝕刻一下噴壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0372" Level="1" Desc="蝕刻二上噴壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0373" Level="1" Desc="蝕刻一上噴壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0374" Level="1" Desc="蝕刻二下噴壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0375" Level="1" Desc="退膜一噴淋壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0376" Level="1" Desc="退膜二噴淋壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0377" Level="1" Desc="退膜三噴淋壓力調整系統異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0378" Level="1" Desc="退膜段出板電眼異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0379" Level="1" Desc="回收段加水流量異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0380" Level="1" Desc="回收液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0381" Level="1" Desc="止水洗液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0382" Level="1" Desc="收板機聯機信號1異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0383" Level="1" Desc="收板機聯機信號2異常" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0384" Level="1" Desc="鹽酸添加槽液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0385" Level="1" Desc="請開啟循環泵" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0386" Level="1" Desc="氧化劑添加主槽液位低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0387" Level="1" Desc="氧化劑添加副槽液位高" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0388" Level="1" Desc="鹽酸添加副槽液位高" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0392" Level="1" Desc="MCB未開啟或跳閘" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0393" Level="1" Desc="蝕刻入料電眼異常，請檢查" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0394" Level="1" Desc="去膜入料電眼異常，請檢查" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0396" Level="1" Desc="氧化劑連續添加超過5分鐘，請檢查" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0403" Level="1" Desc="銅棒用完預警" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0404" Level="1" Desc="銅棒已用完，請更換" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0410" Level="1" Desc="鹽酸添加槽液位低,請添加" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0411" Level="1" Desc="氧化劑添加槽液位低,請添加" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0415" Level="1" Desc="蝕刻循環泵過載，氧化劑停止添加" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0430" Level="1" Desc="鹽酸自動連續添加超時" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0431" Level="1" Desc="氧化劑自動連續添加超時" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0432" Level="1" Desc="蝕刻1液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0433" Level="1" Desc="蝕刻2液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0434" Level="1" Desc="新液洗液位超低" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0435" Level="1" Desc="蝕刻一加熱MC卡死或PLC粘點，請檢查後復位！" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0436" Level="1" Desc="蝕刻二加熱MC卡死或PLC粘點，請檢查後復位！" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0437" Level="1" Desc="剝膜一加熱MC卡死或PLC粘點，請檢查後復位！" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0438" Level="1" Desc="剝膜二加熱MC卡死或PLC粘點，請檢查後復位！" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0439" Level="1" Desc="剝膜三加熱MC卡死或PLC粘點，請檢查後復位！" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0450" Level="1" Desc="蝕刻1槽14天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0451" Level="1" Desc="蝕刻2槽14天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0452" Level="1" Desc="去膜1槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0453" Level="1" Desc="去膜2槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0454" Level="1" Desc="去膜3槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0455" Level="1" Desc="新液洗槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0456" Level="1" Desc="水洗8槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0457" Level="1" Desc="再生機流量異常,氧化劑停止添加" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2250" Level="1" Desc="蝕刻輸送手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2251" Level="1" Desc="補償噴淋手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2252" Level="1" Desc="蝕刻1搖擺A手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2253" Level="1" Desc="蝕刻1搖擺B手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2254" Level="1" Desc="蝕刻循環手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2255" Level="1" Desc="蝕刻2搖擺A手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2256" Level="1" Desc="蝕刻2搖擺B手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2257" Level="1" Desc="回收手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2258" Level="1" Desc="溢流水洗1手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2259" Level="1" Desc="溢流水洗2手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2260" Level="1" Desc="溢流水洗3手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2261" Level="1" Desc="鹽酸添加手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2262" Level="1" Desc="氧化劑添加手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2263" Level="1" Desc="清水洗添加手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2264" Level="1" Desc="蝕刻1加熱手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2265" Level="1" Desc="蝕刻2加熱手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2269" Level="1" Desc="清水閥手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2270" Level="1" Desc="蝕刻1下手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2271" Level="1" Desc="蝕刻2上手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2272" Level="1" Desc="蝕刻1上手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2273" Level="1" Desc="蝕刻2下手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2275" Level="1" Desc="補充蝕刻手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2294" Level="1" Desc="鹽酸補充手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2295" Level="1" Desc="氧化劑補充手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2600" Level="1" Desc="退膜輸送手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2604" Level="1" Desc="新液洗手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2605" Level="1" Desc="止水洗手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2606" Level="1" Desc="溢流水洗4手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2607" Level="1" Desc="溢流水洗5手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2608" Level="1" Desc="溢流水洗6手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2609" Level="1" Desc="酸洗手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2610" Level="1" Desc="溢流水洗7手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2611" Level="1" Desc="溢流水洗8手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2612" Level="1" Desc="強風吹乾1手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2613" Level="1" Desc="強風吹乾2手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2614" Level="1" Desc="熱風吹乾手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2615" Level="1" Desc="風刀趕水手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2616" Level="1" Desc="退膜加熱1手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2617" Level="1" Desc="退膜加熱2手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2618" Level="1" Desc="退膜加熱3手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2619" Level="1" Desc="新液洗加熱手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2620" Level="1" Desc="溢流水洗加熱手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2621" Level="1" Desc="熱風吹乾加熱手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2623" Level="1" Desc="退膜1手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2624" Level="1" Desc="退膜2手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2625" Level="1" Desc="退膜3手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2626" Level="1" Desc="DI水閥手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+    <PLC-ALARM No="0" Code="M2628" Level="1" Desc="噴灑閥手動停止" Solution="" Image="" PLCNo="0" Enable="Y" />
+	<PLC-ALARM No="0" Code="M0301" Level="1" Desc="緊急停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0302" Level="1" Desc="輸送異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0303" Level="1" Desc="電機過載" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0304" Level="1" Desc="顯影變頻器故障" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0305" Level="1" Desc="顯影，補充顯影濾蓋開" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0306" Level="1" Desc="止水洗，溢流水洗1-4濾蓋開" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0308" Level="1" Desc="顯影段機體超溫" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0309" Level="1" Desc="補充顯影段機體超溫" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0310" Level="1" Desc="溢流水洗4段機體超溫" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0311" Level="1" Desc="顯影段加熱漏電或MCB未開啟" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0312" Level="1" Desc="補充顯影段加熱漏電或MCB未開啟" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0313" Level="1" Desc="溢流水洗4段加熱漏電或MCB未開啟" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0314" Level="1" Desc="測速電眼異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0315" Level="1" Desc="機內有堵板，請檢查！" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0316" Level="1" Desc="顯影液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0317" Level="1" Desc="補充顯影液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0318" Level="1" Desc="止水洗液位高" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0319" Level="1" Desc="止水洗液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0320" Level="1" Desc="溢流水洗1-3液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0321" Level="1" Desc="顯影側門蓋開" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0322" Level="1" Desc="顯影段溫度異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0323" Level="1" Desc="補充顯影段溫度異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0324" Level="1" Desc="溢流水洗4段溫度異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0325" Level="1" Desc="顯影添加真空盒液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0326" Level="1" Desc="顯影除泡添加真空盒液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0327" Level="1" Desc="溢流水洗4液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0328" Level="1" Desc="顯影上噴壓力調整系統異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0329" Level="1" Desc="顯影下噴壓力調整系統異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0330" Level="1" Desc="放板機聯機信號1異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0331" Level="1" Desc="放板機聯機信號2異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0332" Level="1" Desc="出板電眼異常" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0333" Level="1" Desc="止水洗液位低" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0334" Level="1" Desc="MCB未開啟或跳閘" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0335" Level="1" Desc="入料電眼異常，請檢查" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0346" Level="1" Desc="前端蝕刻噴壓或控制器異常，輸送停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0350" Level="1" Desc="輸送手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0351" Level="1" Desc="顯影上噴壓手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0352" Level="1" Desc="顯影下噴壓手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0353" Level="1" Desc="顯影A搖擺手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0354" Level="1" Desc="顯影B搖擺手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0355" Level="1" Desc="補充顯影手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0356" Level="1" Desc="止水洗手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0357" Level="1" Desc="溢流水洗1手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0358" Level="1" Desc="溢流水洗2手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0359" Level="1" Desc="溢流水洗3手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0360" Level="1" Desc="溢流水洗4手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0361" Level="1" Desc="強風吹乾1手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0362" Level="1" Desc="強風吹乾2手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0363" Level="1" Desc="風刀趕水手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0365" Level="1" Desc="清水閥手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0369" Level="1" Desc="顯影加熱手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0370" Level="1" Desc="補充顯影加熱手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0371" Level="1" Desc="溢流水洗加熱手動停止" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0460" Level="1" Desc="顯影槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0461" Level="1" Desc="補償顯影槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="1" Enable="Y" />
+    <PLC-ALARM No="0" Code="M0462" Level="1" Desc="溢流水洗4槽2天未排槽保養或請查看液位計" Solution="" Image="" PLCNo="1" Enable="Y" />
+  </PLC-ALARMS>
+</PLC-CONFIG>

@@ -1,0 +1,1308 @@
+<?xml version="1.0"?>
+<PLC-CONFIG xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PLC-ACTIONS>
+    <PLC-ACTION no="0" code="DB150.0" resultIndex="0" resultAddress="W3300" level="0" name="AUTO START" desc="" />
+    <PLC-ACTION no="1" code="DB150.2" resultIndex="1" resultAddress="W3301" level="0" name="STOP" desc="" />
+    <PLC-ACTION no="2" code="DB150.4" resultIndex="2" resultAddress="W3302" level="0" name="ERROR RESET SW" desc="" />
+    <PLC-ACTION no="3" code="DB150.6" resultIndex="3" resultAddress="W3303" level="0" name="ALL INITIAL" desc="" />
+    <PLC-ACTION no="4" code="DB150.8" resultIndex="4" resultAddress="W3304" level="0" name="Other" desc="" />
+    <PLC-ACTION no="5" code="DB150.10" resultIndex="5" resultAddress="W3305" level="0" name="蜂鸣屏蔽" desc="" />
+    <PLC-ACTION no="6" code="DB150.12" resultIndex="6" resultAddress="W3306" level="0" name="设备手动/自动模式" desc="" />
+    <PLC-ACTION no="7" code="DB150.14" resultIndex="7" resultAddress="W3307" level="0" name="滚筒正转" desc="" />
+    <PLC-ACTION no="8" code="DB150.16" resultIndex="8" resultAddress="W3308" level="0" name="滚筒反转" desc="" />
+    <PLC-ACTION no="9" code="DB150.18" resultIndex="9" resultAddress="W3309" level="0" name="滚筒速度" desc="" />
+    <PLC-ACTION no="10" code="DB150.20" resultIndex="10" resultAddress="W330A" level="0" name="" desc="" />
+	<PLC-ACTION no="11" code="DB150.22" resultIndex="11" resultAddress="W330B" level="0" name="" desc="" />
+	<PLC-ACTION no="12" code="DB150.24" resultIndex="12" resultAddress="W330C" level="0" name="" desc="" />
+	<PLC-ACTION no="13" code="DB150.26" resultIndex="13" resultAddress="W330D" level="0" name="" desc="" />
+	<PLC-ACTION no="14" code="DB150.28" resultIndex="14" resultAddress="W330E" level="0" name="" desc="" />
+	<PLC-ACTION no="15" code="DB150.30" resultIndex="15" resultAddress="W330F" level="0" name="" desc="" />
+	<PLC-ACTION no="16" code="DB150.32" resultIndex="16" resultAddress="W3310" level="0" name="" desc="" />
+	<PLC-ACTION no="17" code="DB150.34" resultIndex="17" resultAddress="W3311" level="0" name="测试完成信号" desc="" />
+	<PLC-ACTION no="18" code="DB150.36" resultIndex="18" resultAddress="W3312" level="0" name="滚筒速度" desc="" />
+	<PLC-ACTION no="19" code="DB150.38" resultIndex="19" resultAddress="W3313" level="0" name="滚筒速度" desc="" />
+	<PLC-ACTION no="20" code="DB150.40" resultIndex="20" resultAddress="W3314" level="0" name="滚筒速度" desc="" />
+	<PLC-ACTION no="21" code="DB150.42" resultIndex="21" resultAddress="W3315" level="0" name="X1轴1 JOG+点动按下" desc="" />
+	<PLC-ACTION no="22" code="DB150.44" resultIndex="22" resultAddress="W3316" level="0" name="X1轴1 JOG-点动按下" desc="" />
+	<PLC-ACTION no="23" code="DB150.46" resultIndex="23" resultAddress="W3317" level="0" name="X1轴1 POS1运动按下" desc="" />
+	<PLC-ACTION no="24" code="DB150.48" resultIndex="24" resultAddress="W3318" level="0" name="X1轴1 POS2运动按下" desc="" />
+	<PLC-ACTION no="25" code="DB150.50" resultIndex="25" resultAddress="W3319" level="0" name="X1轴1 POS3运动按下" desc="" />
+	<PLC-ACTION no="26" code="DB150.52" resultIndex="26" resultAddress="W331A" level="0" name="X1轴1 POS4运动按下" desc="" />
+	<PLC-ACTION no="27" code="DB150.54" resultIndex="27" resultAddress="W331B" level="0" name="X1轴1 POS5运动按下" desc="" />
+	<PLC-ACTION no="28" code="DB150.56" resultIndex="28" resultAddress="W331C" level="0" name="X1轴1 停止按下" desc="" />
+	<PLC-ACTION no="29" code="DB150.58" resultIndex="29" resultAddress="W331D" level="0" name="X2轴2 JOG+点动按下" desc="" />
+	<PLC-ACTION no="30" code="DB150.60" resultIndex="30" resultAddress="W331E" level="0" name="X2轴2 JOG-点动按下" desc="" />
+	<PLC-ACTION no="31" code="DB150.62" resultIndex="31" resultAddress="W331F" level="0" name="X2轴2 POS1运动按下" desc="" />
+	<PLC-ACTION no="32" code="DB150.64" resultIndex="32" resultAddress="W3320" level="0" name="X2轴2 POS2运动按下" desc="" />
+	<PLC-ACTION no="33" code="DB150.66" resultIndex="33" resultAddress="W3321" level="0" name="X2轴2 POS3运动按下" desc="" />
+	<PLC-ACTION no="34" code="DB150.68" resultIndex="34" resultAddress="W3322" level="0" name="X2轴2 POS4运动按下" desc="" />
+	<PLC-ACTION no="35" code="DB150.70" resultIndex="35" resultAddress="W3323" level="0" name="X2轴2 POS5运动按下" desc="" />
+	<PLC-ACTION no="36" code="DB150.72" resultIndex="36" resultAddress="W3324" level="0" name="X2轴2 停止按下" desc="" />
+	<PLC-ACTION no="37" code="DB150.74" resultIndex="37" resultAddress="W3325" level="0" name="仪器轴3 JOG+点动按下" desc="" />
+	<PLC-ACTION no="38" code="DB150.76" resultIndex="38" resultAddress="W3326" level="0" name="仪器轴3 JOG-点动按下" desc="" />
+	<PLC-ACTION no="39" code="DB150.78" resultIndex="39" resultAddress="W3327" level="0" name="仪器轴3 POS1运动按下" desc="" />
+	<PLC-ACTION no="40" code="DB150.80" resultIndex="40" resultAddress="W3328" level="0" name="仪器轴3 POS2运动按下" desc="" />
+	<PLC-ACTION no="41" code="DB150.82" resultIndex="41" resultAddress="W3329" level="0" name="仪器轴3 POS3运动按下" desc="" />
+    <PLC-ACTION no="42" code="DB150.84" resultIndex="42" resultAddress="W332A" level="0" name="HMI-仪器轴3 POS4运动按下" desc="" />
+    <PLC-ACTION no="43" code="DB150.86" resultIndex="43" resultAddress="W332B" level="0" name="HMI-仪器轴3 POS5运动按下" desc="" />
+    <PLC-ACTION no="44" code="DB150.88" resultIndex="44" resultAddress="W332C" level="0" name="HMI-仪器轴3 停止按下" desc="" />
+    <PLC-ACTION no="45" code="DB150.90" resultIndex="45" resultAddress="W332D" level="0" name="HMI-升降轴4 JOG+点动按下" desc="" />
+    <PLC-ACTION no="46" code="DB150.92" resultIndex="46" resultAddress="W332E" level="0" name="HMI-升降轴4 JOG-点动按下" desc="" />
+    <PLC-ACTION no="47" code="DB150.94" resultIndex="47" resultAddress="W332F" level="0" name="HMI-升降轴4 POS1运动按下" desc="" />
+    <PLC-ACTION no="48" code="DB150.96" resultIndex="48" resultAddress="W3330" level="0" name="HMI-升降轴4 POS2运动按下" desc="" />
+    <PLC-ACTION no="49" code="DB150.98" resultIndex="49" resultAddress="W3331" level="0" name="HMI-升降轴4 POS3运动按下" desc="" />
+    <PLC-ACTION no="50" code="DB150.100" resultIndex="50" resultAddress="W3332" level="0" name="HMI-升降轴4 POS4运动按下" desc="" />
+    <PLC-ACTION no="51" code="DB150.102" resultIndex="51" resultAddress="W3333" level="0" name="HMI-升降轴4 POS5运动按下" desc="" />
+    <PLC-ACTION no="52" code="DB150.104" resultIndex="52" resultAddress="W3334" level="0" name="HMI-升降轴4 停止按下" desc="" />
+    <PLC-ACTION no="53" code="DB150.106" resultIndex="53" resultAddress="W3335" level="0" name="HMI-X1轴1伺服使能释放" desc="" />
+    <PLC-ACTION no="54" code="DB150.108" resultIndex="54" resultAddress="W3336" level="0" name="HMI-X2轴2伺服使能释放" desc="" />
+    <PLC-ACTION no="55" code="DB150.110" resultIndex="55" resultAddress="W3337" level="0" name="HMI-仪器轴3伺服使能释放" desc="" />
+	<PLC-ACTION no="56" code="DB150.112" resultIndex="56" resultAddress="W3338" level="0" name="HMI-升降轴4伺服使能释放" desc="" />
+	<PLC-ACTION no="57" code="DB150.114" resultIndex="57" resultAddress="W3339" level="0" name="HMI-X1轴1速度设置" desc="" />
+	<PLC-ACTION no="58" code="DB150.116" resultIndex="58" resultAddress="W333A" level="0" name="HMI-X1轴1POS1位置设置" desc="" />
+	<PLC-ACTION no="59" code="DB150.118" resultIndex="59" resultAddress="W333B" level="0" name="HMI-X1轴1POS2位置设置" desc="" />
+	<PLC-ACTION no="60" code="DB150.120" resultIndex="60" resultAddress="W333C" level="0" name="HMI-X1轴1POS3位置设置" desc="" />
+	<PLC-ACTION no="61" code="DB150.122" resultIndex="61" resultAddress="W333D" level="0" name="HMI-X1轴1POS4位置设置" desc="" />
+	<PLC-ACTION no="62" code="DB150.124" resultIndex="62" resultAddress="W333E" level="0" name="HMI-X1轴1POS5位置设置" desc="" />
+	<PLC-ACTION no="63" code="DB150.126" resultIndex="63" resultAddress="W333F" level="0" name="HMI-X2轴2速度设置" desc="" />
+	<PLC-ACTION no="64" code="DB150.128" resultIndex="64" resultAddress="W3340" level="0" name="HMI-X2轴2POS1位置设置" desc="" />
+	<PLC-ACTION no="65" code="DB150.130" resultIndex="65" resultAddress="W3341" level="0" name="HMI-X2轴2POS2位置设置" desc="" />
+	<PLC-ACTION no="66" code="DB150.132" resultIndex="66" resultAddress="W3342" level="0" name="HMI-X2轴2POS3位置设置" desc="" />
+	<PLC-ACTION no="67" code="DB150.134" resultIndex="67" resultAddress="W3343" level="0" name="HMI-X2轴2POS4位置设置" desc="" />
+	<PLC-ACTION no="68" code="DB150.136" resultIndex="68" resultAddress="W3344" level="0" name="HMI-X2轴2POS5位置设置" desc="" />
+	<PLC-ACTION no="69" code="DB150.138" resultIndex="69" resultAddress="W3345" level="0" name="HMI-仪器轴3速度设置" desc="" />
+	<PLC-ACTION no="70" code="DB150.140" resultIndex="70" resultAddress="W3346" level="0" name="HMI-仪器轴3POS1位置设置" desc="" />
+	<PLC-ACTION no="71" code="DB150.142" resultIndex="71" resultAddress="W3347" level="0" name="HMI-仪器轴3POS2位置设置" desc="" />
+	<PLC-ACTION no="72" code="DB150.144" resultIndex="72" resultAddress="W3348" level="0" name="HMI-仪器轴3POS3位置设置" desc="" />
+	<PLC-ACTION no="73" code="DB150.146" resultIndex="73" resultAddress="W3349" level="0" name="HMI-仪器轴3POS4位置设置" desc="" />
+	<PLC-ACTION no="74" code="DB150.148" resultIndex="74" resultAddress="W334A" level="0" name="HMI-仪器轴3POS5位置设置" desc="" />
+	<PLC-ACTION no="75" code="DB150.150" resultIndex="75" resultAddress="W334B" level="0" name="HMI-升降轴4速度设置" desc="" />
+	<PLC-ACTION no="76" code="DB150.152" resultIndex="76" resultAddress="W334C" level="0" name="HMI-升降轴4POS1位置设置" desc="" />
+	<PLC-ACTION no="77" code="DB150.154" resultIndex="77" resultAddress="W334D" level="0" name="HMI-升降轴4POS2位置设置" desc="" />
+	<PLC-ACTION no="78" code="DB150.156" resultIndex="78" resultAddress="W334E" level="0" name="HMI-升降轴4POS3位置设置" desc="" />
+	<PLC-ACTION no="79" code="DB150.158" resultIndex="79" resultAddress="W334F" level="0" name="HMI-升降轴4POS4位置设置" desc="" />
+	<PLC-ACTION no="80" code="DB150.160" resultIndex="80" resultAddress="W3350" level="0" name="HMI-升降轴4POS5位置设置" desc="" />
+	<PLC-ACTION no="81" code="DB150.162" resultIndex="81" resultAddress="W3351" level="0" name="HMI-X1设置零点" desc="" />
+	<PLC-ACTION no="82" code="DB150.164" resultIndex="82" resultAddress="W3352" level="0" name="HMI-X2设置零点" desc="" />
+	<PLC-ACTION no="83" code="DB150.166" resultIndex="83" resultAddress="W3353" level="0" name="HMI-仪器轴设置零点" desc="" />
+	<PLC-ACTION no="84" code="DB150.168" resultIndex="84" resultAddress="W3354" level="0" name="HMI-升降轴设置参考点" desc="" />
+	<PLC-ACTION no="85" code="DB150.170" resultIndex="85" resultAddress="W3355" level="0" name="检测直径" desc="" />
+	<PLC-ACTION no="86" code="DB150.172" resultIndex="86" resultAddress="W3356" level="0" name="总长度" desc="" />
+	<PLC-ACTION no="87" code="DB150.174" resultIndex="87" resultAddress="W3357" level="0" name="长度允许偏差" desc="" />
+	<PLC-ACTION no="88" code="DB150.176" resultIndex="88" resultAddress="W3358" level="0" name="单晶起始坐标" desc="" />
+	<PLC-ACTION no="89" code="DB150.178" resultIndex="89" resultAddress="W3359" level="0" name="检测起始坐标" desc="" />
+	<PLC-ACTION no="90" code="DB150.180" resultIndex="90" resultAddress="W335A" level="0" name="检测结束坐标" desc="" />
+	<PLC-ACTION no="91" code="DB150.182" resultIndex="91" resultAddress="W335B" level="0" name="检测间隔距离" desc="" />
+	<PLC-ACTION no="92" code="DB150.184" resultIndex="92" resultAddress="W335C" level="0" name="复测次数" desc="" />
+	<PLC-ACTION no="93" code="DB150.186" resultIndex="93" resultAddress="W335D" level="0" name="" desc="" />
+	<PLC-ACTION no="94" code="DB150.188" resultIndex="94" resultAddress="W335E" level="0" name="" desc="" />
+	<PLC-ACTION no="95" code="DB150.190" resultIndex="95" resultAddress="W335F" level="0" name="" desc="" />
+	<PLC-ACTION no="96" code="DB150.192" resultIndex="96" resultAddress="W3360" level="0" name="" desc="" />
+    <PLC-ACTION no="97" code="DB150.194" resultIndex="97" resultAddress="W3361" level="0" name="" desc="" />
+    <PLC-ACTION no="98" code="DB150.196" resultIndex="98" resultAddress="W3362" level="0" name="" desc="" />
+    <PLC-ACTION no="99" code="DB150.198" resultIndex="99" resultAddress="W3363" level="0" name="" desc="" />
+    <PLC-ACTION no="100" code="DB150.200" resultIndex="100" resultAddress="W3364" level="0" name="" desc="" />
+
+  </PLC-ACTIONS>
+  <PLC-EQP-SETTINGS>
+    <PLC-EQP-SETTING no="0" code="X1000" enable="true" name="MAIN POWER CHECK RELAY" />
+    <PLC-EQP-SETTING no="1" code="X1001" enable="true" name="UTILITY AIR PRESSURE LOW 1" />
+    <PLC-EQP-SETTING no="2" code="X1002" enable="true" name="UTILITY AIR PRESSURE LOW 2" />
+    <PLC-EQP-SETTING no="3" code="X1003" enable="true" name="UTILITY AIR PRESSURE LOW 3" />
+    <PLC-EQP-SETTING no="4" code="X1004" enable="true" name="UTILITY AIR PRESSURE LOW 4" />
+    <PLC-EQP-SETTING no="5" code="X1005" enable="true" name="UTILITY VACUUM PRESSURE ALARM " />
+    <PLC-EQP-SETTING no="6" code="X1006" enable="true" name="HEATER#1(CHUCK) EOCR TRIP ALARM(NO)" />
+    <PLC-EQP-SETTING no="7" code="X1007" enable="true" name="HEATER#1(CHUCK) ALARM1" />
+    <PLC-EQP-SETTING no="8" code="X1008" enable="true" name="HEATER#1(CHUCK) ALARM2" />
+    <PLC-EQP-SETTING no="9" code="X1009" enable="true" name="HEATER#2(ROLLER) ALARM1" />
+    <PLC-EQP-SETTING no="10" code="X100A" enable="true" name="HEATER#2(ROLLER) ALARM2" />
+    <PLC-EQP-SETTING no="11" code="X100B" enable="true" name="HEATER#3(CUTTER) ALARM1" />
+    <PLC-EQP-SETTING no="12" code="X100C" enable="true" name="HEATER#3(CUTTER) ALARM2" />
+    <PLC-EQP-SETTING no="13" code="X100D" enable="true" name="TM#1 ALARM" />
+    <PLC-EQP-SETTING no="14" code="X100E" enable="true" name="TM#2 ALARM" />
+    <PLC-EQP-SETTING no="15" code="X100F" enable="true" name="" />
+    <PLC-EQP-SETTING no="16" code="X1010" enable="true" name="STD1 DRIVER ALARM" />
+    <PLC-EQP-SETTING no="17" code="X1011" enable="true" name="STD1 DRIVER READY" />
+    <PLC-EQP-SETTING no="18" code="X1012" enable="true" name="STD2 DRIVER ALARM" />
+    <PLC-EQP-SETTING no="19" code="X1013" enable="true" name="STD2 DRIVER READY" />
+    <PLC-EQP-SETTING no="20" code="X1014" enable="true" name="STD3 DRIVER ALARM" />
+    <PLC-EQP-SETTING no="21" code="X1015" enable="true" name="STD3 DRIVER READY" />
+    <PLC-EQP-SETTING no="22" code="X1016" enable="true" name="STD4 DRIVER ALARM" />
+    <PLC-EQP-SETTING no="23" code="X1017" enable="true" name="STD4 DRIVER READY" />
+    <PLC-EQP-SETTING no="24" code="X1018" enable="true" name="STD5 DRIVER ALARM" />
+    <PLC-EQP-SETTING no="25" code="X1019" enable="true" name="STD5 DRIVER READY" />
+    <PLC-EQP-SETTING no="26" code="X101A" enable="true" name="" />
+    <PLC-EQP-SETTING no="27" code="X101B" enable="true" name="" />
+    <PLC-EQP-SETTING no="28" code="X101C" enable="true" name="" />
+    <PLC-EQP-SETTING no="29" code="X101D" enable="true" name="" />
+    <PLC-EQP-SETTING no="30" code="X101E" enable="true" name="" />
+    <PLC-EQP-SETTING no="31" code="X101F" enable="true" name="" />
+    <PLC-EQP-SETTING no="32" code="X1020" enable="true" name="IONIZER#1 ALAMR" />
+    <PLC-EQP-SETTING no="33" code="X1021" enable="true" name="IONIZER#1 READDY" />
+    <PLC-EQP-SETTING no="34" code="X1022" enable="true" name="IONIZER#2 ALAMR" />
+    <PLC-EQP-SETTING no="35" code="X1023" enable="true" name="IONIZER#2 READDY" />
+    <PLC-EQP-SETTING no="36" code="X1024" enable="true" name="IONIZER#3 ALAMR" />
+    <PLC-EQP-SETTING no="37" code="X1025" enable="true" name="IONIZER#3 READDY" />
+    <PLC-EQP-SETTING no="38" code="X1026" enable="true" name="IONIZER#4 ALAMR" />
+    <PLC-EQP-SETTING no="39" code="X1027" enable="true" name="IONIZER#4 READDY" />
+    <PLC-EQP-SETTING no="40" code="X1028" enable="true" name="IONIZER#5 ALAMR" />
+    <PLC-EQP-SETTING no="41" code="X1029" enable="true" name="IONIZER#5 READDY" />
+    <PLC-EQP-SETTING no="42" code="X102A" enable="true" name="IONIZER#6 ALAMR" />
+    <PLC-EQP-SETTING no="43" code="X102B" enable="true" name="IONIZER#6 READDY" />
+    <PLC-EQP-SETTING no="44" code="X102C" enable="true" name="IONIZER#7 ALAMR" />
+    <PLC-EQP-SETTING no="45" code="X102D" enable="true" name="IONIZER#7 READDY" />
+    <PLC-EQP-SETTING no="46" code="X102E" enable="true" name="" />
+    <PLC-EQP-SETTING no="47" code="X102F" enable="true" name="" />
+    <PLC-EQP-SETTING no="48" code="X1030" enable="true" name="" />
+    <PLC-EQP-SETTING no="49" code="X1031" enable="true" name="" />
+    <PLC-EQP-SETTING no="50" code="X1032" enable="true" name="" />
+    <PLC-EQP-SETTING no="51" code="X1033" enable="true" name="" />
+    <PLC-EQP-SETTING no="52" code="X1034" enable="true" name="" />
+    <PLC-EQP-SETTING no="53" code="X1035" enable="true" name="" />
+    <PLC-EQP-SETTING no="54" code="X1036" enable="true" name="" />
+    <PLC-EQP-SETTING no="55" code="X1037" enable="true" name="" />
+    <PLC-EQP-SETTING no="56" code="X1038" enable="true" name="" />
+    <PLC-EQP-SETTING no="57" code="X1039" enable="true" name="" />
+    <PLC-EQP-SETTING no="58" code="X103A" enable="true" name="" />
+    <PLC-EQP-SETTING no="59" code="X103B" enable="true" name="" />
+    <PLC-EQP-SETTING no="60" code="X103C" enable="true" name="" />
+    <PLC-EQP-SETTING no="61" code="X103D" enable="true" name="" />
+    <PLC-EQP-SETTING no="62" code="X103E" enable="true" name="" />
+    <PLC-EQP-SETTING no="63" code="X103F" enable="true" name="" />
+    <PLC-EQP-SETTING no="64" code="X1040" enable="true" name="EXPENDER CLAMP UP SENSOR" />
+    <PLC-EQP-SETTING no="65" code="X1041" enable="true" name="EXPENDER CLAMP DN SENSOR " />
+    <PLC-EQP-SETTING no="66" code="X1042" enable="true" name="RESERVED" />
+    <PLC-EQP-SETTING no="67" code="X1043" enable="true" name="RESERVED" />
+    <PLC-EQP-SETTING no="68" code="X1044" enable="true" name="REMOVE ROLLER UP SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="69" code="X1045" enable="true" name="REMOVE ROLLER DN SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="70" code="X1046" enable="true" name="REMOVE ROLLER UP SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="71" code="X1047" enable="true" name="REMOVE ROLLER DN SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="72" code="X1048" enable="true" name="BOND ROLLER UP SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="73" code="X1049" enable="true" name="BOND ROLLER DN SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="74" code="X104A" enable="true" name="BOND ROLLER UP SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="75" code="X104B" enable="true" name="BOND ROLLER DN SEFNSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="76" code="X104C" enable="true" name="BOND ROLLER  PRESSURE SENSOR" />
+    <PLC-EQP-SETTING no="77" code="X104D" enable="true" name="CENTER PIN UP SENSOR" />
+    <PLC-EQP-SETTING no="78" code="X104E" enable="true" name="CENTER PIN DN SENSOR" />
+    <PLC-EQP-SETTING no="79" code="X104F" enable="true" name="TAPE EDIT UP SENSOR (TOP)(LEFT)" />
+    <PLC-EQP-SETTING no="80" code="X1050" enable="true" name="TAPE EDIT DN SENSOR (TOP)(LEFT)" />
+    <PLC-EQP-SETTING no="81" code="X1051" enable="true" name="TAPE EDIT UP SENSOR (TOP)(RIGHT)" />
+    <PLC-EQP-SETTING no="82" code="X1052" enable="true" name="TAPE EDIT DN SENSOR (TOP)(RIGHT)" />
+    <PLC-EQP-SETTING no="83" code="X1053" enable="true" name="TAPE EDIT UP SENSOR (BOTTOM)(LEFT)" />
+    <PLC-EQP-SETTING no="84" code="X1054" enable="true" name="TAPE EDIT DN SENSOR (BOTTOM)(LEFT)" />
+    <PLC-EQP-SETTING no="85" code="X1055" enable="true" name="TAPE EDIT UP SENSOR (BOTTOM)(RIGHT)" />
+    <PLC-EQP-SETTING no="86" code="X1056" enable="true" name="TAPE EDIT DN SENSOR (BOTTOM)(RIGHT)" />
+    <PLC-EQP-SETTING no="87" code="X1057" enable="true" name="SUPPLY FEED ROLLER UP SENSRO(LEFT)" />
+    <PLC-EQP-SETTING no="88" code="X1058" enable="true" name="SUPPLY FEED ROLLER DN SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="89" code="X1059" enable="true" name="SUPPLY FEED ROLLER UP SENSRO(RIGHT)" />
+    <PLC-EQP-SETTING no="90" code="X105A" enable="true" name="SUPPLY FEED ROLLER DN SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="91" code="X105B" enable="true" name="USED FEED ROLLER UP SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="92" code="X105C" enable="true" name="USED FEED ROLLER DN SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="93" code="X105D" enable="true" name="USED FEED ROLLER UP SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="94" code="X105E" enable="true" name="USED FEED ROLLER DN SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="95" code="X105F" enable="true" name="" />
+    <PLC-EQP-SETTING no="96" code="X1060" enable="true" name="REMOVE TENSION ROLLER UP SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="97" code="X1061" enable="true" name="REMOVE TENSION ROLLER DN SENSOR(LEFT)" />
+    <PLC-EQP-SETTING no="98" code="X1062" enable="true" name="REMOVE TENSION ROLLER UP SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="99" code="X1063" enable="true" name="REMOVE TENSION ROLLER DN SENSOR(RIGHT)" />
+    <PLC-EQP-SETTING no="100" code="X1064" enable="true" name="USED ROLLER CLAMP FWD SENSOR" />
+    <PLC-EQP-SETTING no="101" code="X1065" enable="true" name="USED ROLLER CLAMP BWD SENSOR" />
+    <PLC-EQP-SETTING no="102" code="X1066" enable="true" name="CUTTER PRE-POSITION FWD SENSOR" />
+    <PLC-EQP-SETTING no="103" code="X1067" enable="true" name="CUTTER PRE-POSITION BWD SENSOR" />
+    <PLC-EQP-SETTING no="104" code="X1068" enable="true" name="CUTTER COVER UP (CLOSE) SENSOR" />
+    <PLC-EQP-SETTING no="105" code="X1069" enable="true" name="CUTTER COVER DN (OPEN) SENSOR" />
+    <PLC-EQP-SETTING no="106" code="X106A" enable="true" name="CUTTER ROTATION " />
+    <PLC-EQP-SETTING no="107" code="X106B" enable="true" name="" />
+    <PLC-EQP-SETTING no="108" code="X106C" enable="true" name="SUPPORT ROLLER UP SENSOR" />
+    <PLC-EQP-SETTING no="109" code="X106D" enable="true" name="SUPPORT ROLLER DN SENSOR" />
+    <PLC-EQP-SETTING no="110" code="X106E" enable="true" name="SUPPROT ROLLER PRESSURE SENSOR" />
+    <PLC-EQP-SETTING no="111" code="X106F" enable="true" name="SUPPROT ROLLER POSITION CONVERSION UP" />
+    <PLC-EQP-SETTING no="112" code="X1070" enable="true" name="SUPPROT ROLLER POSITION CONVERSION DN" />
+    <PLC-EQP-SETTING no="113" code="X1071" enable="true" name="CUTTER BLADE TRACK OVER SENSOR (NC CONTACT)" />
+    <PLC-EQP-SETTING no="114" code="X1072" enable="true" name="CUTTER BLADE OVER LOAD SENSOR (NC CONTACT)" />
+    <PLC-EQP-SETTING no="115" code="X1073" enable="true" name="CUTTER BLADE BROKEN CHECK SENSOR" />
+    <PLC-EQP-SETTING no="116" code="X1074" enable="true" name="" />
+    <PLC-EQP-SETTING no="117" code="X1075" enable="true" name="" />
+    <PLC-EQP-SETTING no="118" code="X1076" enable="true" name="" />
+    <PLC-EQP-SETTING no="119" code="X1077" enable="true" name="" />
+    <PLC-EQP-SETTING no="120" code="X1078" enable="true" name="" />
+    <PLC-EQP-SETTING no="121" code="X1079" enable="true" name="" />
+    <PLC-EQP-SETTING no="122" code="X107A" enable="true" name="" />
+    <PLC-EQP-SETTING no="123" code="X107B" enable="true" name="CHUCK VACUUM ON SENSOR" />
+    <PLC-EQP-SETTING no="124" code="X107C" enable="true" name="CHUCK 3PIN VACUUM SENSOR" />
+    <PLC-EQP-SETTING no="125" code="X107D" enable="true" name="CHUCK LOCK VACUUM SENSOR" />
+    <PLC-EQP-SETTING no="126" code="X107E" enable="true" name="LOAD PORT1 VACUUM SENSOR" />
+    <PLC-EQP-SETTING no="127" code="X107F" enable="true" name="LOAD PORT2 VACUUM SENSOR" />
+    <PLC-EQP-SETTING no="128" code="X1100" enable="true" name="LOAD PORT18 INCH DETEC SENSOR1" />
+    <PLC-EQP-SETTING no="129" code="X1101" enable="true" name="LOAD PORT18 INCH DETEC SENSOR2" />
+    <PLC-EQP-SETTING no="130" code="X1102" enable="true" name="LOAD PORT18 INCH DETEC SENSOR3" />
+    <PLC-EQP-SETTING no="131" code="X1103" enable="true" name="LOAD PORT18 INCH DETEC SENSOR4" />
+    <PLC-EQP-SETTING no="132" code="X1104" enable="true" name="LOAD PORT112 INCH DETEC SENSOR1" />
+    <PLC-EQP-SETTING no="133" code="X1105" enable="true" name="LOAD PORT112 INCH DETEC SENSOR2" />
+    <PLC-EQP-SETTING no="134" code="X1106" enable="true" name="LOAD PORT112 INCH DETEC SENSOR3" />
+    <PLC-EQP-SETTING no="135" code="X1107" enable="true" name="LOAD PORT112 INCH DETEC SENSOR4" />
+    <PLC-EQP-SETTING no="136" code="X1108" enable="true" name="LOAD PORT1 CLAMP FWD SENSOR" />
+    <PLC-EQP-SETTING no="137" code="X1109" enable="true" name="LOAD PORT1 CLAMP BWD SENSOR" />
+    <PLC-EQP-SETTING no="138" code="X110A" enable="true" name="LOAD PORT1 STAGE FWD SENSOR" />
+    <PLC-EQP-SETTING no="139" code="X110B" enable="true" name="LOAD PORT1 STAGE BWD SENSOR" />
+    <PLC-EQP-SETTING no="140" code="X110C" enable="true" name="LOAD PORT1 COVER LATCH FWD SENSOR" />
+    <PLC-EQP-SETTING no="141" code="X110D" enable="true" name="LOAD PORT1 COVER LATEC BWD SENSOR" />
+    <PLC-EQP-SETTING no="142" code="X110E" enable="true" name="LOAD PORT1 MAP FWD SENSOR" />
+    <PLC-EQP-SETTING no="143" code="X110F" enable="true" name="LOAD PORT1 MAP BWD SENSOR" />
+    <PLC-EQP-SETTING no="144" code="X1110" enable="true" name="LOAD PORT1 MAPPING DETECT SENSOR" />
+    <PLC-EQP-SETTING no="145" code="X1111" enable="true" name="LOAD PORT1 MAPPING CONV'S FWD (12INCH)" />
+    <PLC-EQP-SETTING no="146" code="X1112" enable="true" name="LOAD PORT1 MAPPING CONV'S BWD (8INCH)" />
+    <PLC-EQP-SETTING no="147" code="X1113" enable="true" name="LOAD PORT1 COVER DETECT SENSOR" />
+    <PLC-EQP-SETTING no="148" code="X1114" enable="true" name="LOAD PORT1 COVER PLATE OPEN SENSOR" />
+    <PLC-EQP-SETTING no="149" code="X1115" enable="true" name="LOAD PORT1 COVER PLATER CLOSE SENSOR" />
+    <PLC-EQP-SETTING no="150" code="X1116" enable="true" name="PROTRUSION SENSOR1" />
+    <PLC-EQP-SETTING no="151" code="X1117" enable="true" name="PROTRUSION SENSOR2" />
+    <PLC-EQP-SETTING no="152" code="X1118" enable="true" name="" />
+    <PLC-EQP-SETTING no="153" code="X1119" enable="true" name="" />
+    <PLC-EQP-SETTING no="154" code="X111A" enable="true" name="" />
+    <PLC-EQP-SETTING no="155" code="X111B" enable="true" name="" />
+    <PLC-EQP-SETTING no="156" code="X111C" enable="true" name="" />
+    <PLC-EQP-SETTING no="157" code="X111D" enable="true" name="" />
+    <PLC-EQP-SETTING no="158" code="X111E" enable="true" name="" />
+    <PLC-EQP-SETTING no="159" code="X111F" enable="true" name="" />
+    <PLC-EQP-SETTING no="160" code="X1120" enable="true" name="LOAD PORT2 8 INCH DETEC SENSOR1" />
+    <PLC-EQP-SETTING no="161" code="X1121" enable="true" name="LOAD PORT2 8 INCH DETEC SENSOR2" />
+    <PLC-EQP-SETTING no="162" code="X1122" enable="true" name="LOAD PORT2 8 INCH DETEC SENSOR3" />
+    <PLC-EQP-SETTING no="163" code="X1123" enable="true" name="LOAD PORT2 8 INCH DETEC SENSOR4" />
+    <PLC-EQP-SETTING no="164" code="X1124" enable="true" name="LOAD PORT2 12 INCH DETEC SENSOR1" />
+    <PLC-EQP-SETTING no="165" code="X1125" enable="true" name="LOAD PORT2 12 INCH DETEC SENSOR2" />
+    <PLC-EQP-SETTING no="166" code="X1126" enable="true" name="LOAD PORT2 12 INCH DETEC SENSOR3" />
+    <PLC-EQP-SETTING no="167" code="X1127" enable="true" name="LOAD PORT2 12 INCH DETEC SENSOR4" />
+    <PLC-EQP-SETTING no="168" code="X1128" enable="true" name="LOAD PORT2 CLAMP FWD SENSOR" />
+    <PLC-EQP-SETTING no="169" code="X1129" enable="true" name="LOAD PORT2 CLAMP BWD SENSOR" />
+    <PLC-EQP-SETTING no="170" code="X112A" enable="true" name="LOAD PORT2 STAGE FWD SENSOR" />
+    <PLC-EQP-SETTING no="171" code="X112B" enable="true" name="LOAD PORT2 STAGE BWD SENSOR" />
+    <PLC-EQP-SETTING no="172" code="X112C" enable="true" name="LOAD PORT2 COVER LATCH FWD SENSOR" />
+    <PLC-EQP-SETTING no="173" code="X112D" enable="true" name="LOAD PORT2 COVER LATEC BWD SENSOR" />
+    <PLC-EQP-SETTING no="174" code="X112E" enable="true" name="LOAD PORT2 MAP FWD SENSOR" />
+    <PLC-EQP-SETTING no="175" code="X112F" enable="true" name="LOAD PORT2 MAP BWD SENSOR" />
+    <PLC-EQP-SETTING no="176" code="X1130" enable="true" name="LOAD PORT2 MAPPING DETECT SENSOR" />
+    <PLC-EQP-SETTING no="177" code="X1131" enable="true" name="LOAD PORT2 MAPPING CONV'S FWD (12INCH)" />
+    <PLC-EQP-SETTING no="178" code="X1132" enable="true" name="LOAD PORT2 MAPPING CONV'S BWD (8INCH)" />
+    <PLC-EQP-SETTING no="179" code="X1133" enable="true" name="LOAD PORT2 COVER DETECT SENSOR" />
+    <PLC-EQP-SETTING no="180" code="X1134" enable="true" name="LOAD PORT2 COVER PLATE OPEN SENSOR" />
+    <PLC-EQP-SETTING no="181" code="X1135" enable="true" name="LOAD PORT2 COVER PLATER CLOSE SENSOR" />
+    <PLC-EQP-SETTING no="182" code="X1136" enable="true" name="PROTRUSION SENSOR1" />
+    <PLC-EQP-SETTING no="183" code="X1137" enable="true" name="PROTRUSION SENSOR2" />
+    <PLC-EQP-SETTING no="184" code="X1138" enable="true" name="" />
+    <PLC-EQP-SETTING no="185" code="X1139" enable="true" name="" />
+    <PLC-EQP-SETTING no="186" code="X113A" enable="true" name="" />
+    <PLC-EQP-SETTING no="187" code="X113B" enable="true" name="" />
+    <PLC-EQP-SETTING no="188" code="X113C" enable="true" name="" />
+    <PLC-EQP-SETTING no="189" code="X113D" enable="true" name="" />
+    <PLC-EQP-SETTING no="190" code="X113E" enable="true" name="" />
+    <PLC-EQP-SETTING no="191" code="X113F" enable="true" name="" />
+    <PLC-EQP-SETTING no="192" code="X1180" enable="true" name="CHUCK CHECK SENSOR-8" />
+    <PLC-EQP-SETTING no="193" code="X1181" enable="true" name="CHUCK CHECK SENSOR-12" />
+    <PLC-EQP-SETTING no="194" code="X1182" enable="true" name="TAPE LOCK SWITCH" />
+    <PLC-EQP-SETTING no="195" code="X1183" enable="true" name="TAPE FEED SWITCH" />
+    <PLC-EQP-SETTING no="196" code="X1184" enable="true" name="TAPE CHANGE SWITCH" />
+    <PLC-EQP-SETTING no="197" code="X1185" enable="true" name="CHUCK LOCK SWITCH" />
+    <PLC-EQP-SETTING no="198" code="X1186" enable="true" name="SUPPLY TAPE EMPTY CHECK SENSOR" />
+    <PLC-EQP-SETTING no="199" code="X1187" enable="true" name="USED TAPE FULL CHECK SENSOR" />
+    <PLC-EQP-SETTING no="200" code="X1188" enable="true" name="SUPPLY CLAMP UP/DN CY UP SENSOR" />
+    <PLC-EQP-SETTING no="201" code="X1189" enable="true" name="SUPPLY CLAMP UP/DN DN SENSOR" />
+    <PLC-EQP-SETTING no="202" code="X118A" enable="true" name="USED TAPE CLAMP UP/DN CY UP SENSOR" />
+    <PLC-EQP-SETTING no="203" code="X118B" enable="true" name="USED TAPE CLAMP UP/DN CY DN SENSOR" />
+    <PLC-EQP-SETTING no="204" code="X118C" enable="true" name="PROTECTION TAPE TENSION BAR UP SENSOR" />
+    <PLC-EQP-SETTING no="205" code="X118D" enable="true" name="Protection Flm Full Check Sensor" />
+    <PLC-EQP-SETTING no="206" code="X118E" enable="true" name="USED TAPE CUT CHECK SENSOR" />
+    <PLC-EQP-SETTING no="207" code="X118F" enable="true" name="USED TAPE CUT CHECK SENSOR" />
+    <PLC-EQP-SETTING no="208" code="X1190" enable="true" name="" />
+    <PLC-EQP-SETTING no="209" code="X1191" enable="true" name="" />
+    <PLC-EQP-SETTING no="210" code="X1192" enable="true" name="" />
+    <PLC-EQP-SETTING no="211" code="X1193" enable="true" name="" />
+    <PLC-EQP-SETTING no="212" code="X1194" enable="true" name="DOOR LOCK 1" />
+    <PLC-EQP-SETTING no="213" code="X1195" enable="true" name="DOOR LOCK 2" />
+    <PLC-EQP-SETTING no="214" code="X1196" enable="true" name="DOOR LOCK 3" />
+    <PLC-EQP-SETTING no="215" code="X1197" enable="true" name="DOOR LOCK 4" />
+    <PLC-EQP-SETTING no="216" code="X1198" enable="true" name="DOOR LOCK 5" />
+    <PLC-EQP-SETTING no="217" code="X1199" enable="true" name="DOOR CLOSE 1" />
+    <PLC-EQP-SETTING no="218" code="X119A" enable="true" name="DOOR CLOSE 2" />
+    <PLC-EQP-SETTING no="219" code="X119B" enable="true" name="DOOR CLOSE 3" />
+    <PLC-EQP-SETTING no="220" code="X119C" enable="true" name="DOOR CLOSE 4" />
+    <PLC-EQP-SETTING no="221" code="X119D" enable="true" name="DOOR CLOSE 5" />
+    <PLC-EQP-SETTING no="222" code="X119E" enable="true" name="" />
+    <PLC-EQP-SETTING no="223" code="X119F" enable="true" name="" />
+    <PLC-EQP-SETTING no="224" code="X11C0" enable="true" name="OUTPUT DATA BIT 0" />
+    <PLC-EQP-SETTING no="225" code="X11C1" enable="true" name="OUTPUT DATA BIT 2" />
+    <PLC-EQP-SETTING no="226" code="X11C2" enable="true" name="OUTPUT DATA BIT 4" />
+    <PLC-EQP-SETTING no="227" code="X11C3" enable="true" name="OUTPUT DATA BIT 6" />
+    <PLC-EQP-SETTING no="228" code="X11C4" enable="true" name="OUT RESERVE" />
+    <PLC-EQP-SETTING no="229" code="X11C5" enable="true" name="OUT RESERVE" />
+    <PLC-EQP-SETTING no="230" code="X11C6" enable="true" name="OUT RESERVE" />
+    <PLC-EQP-SETTING no="231" code="X11C7" enable="true" name="READY" />
+    <PLC-EQP-SETTING no="232" code="X11C8" enable="true" name="OUTPUT DATA BIT 1" />
+    <PLC-EQP-SETTING no="233" code="X11C9" enable="true" name="OUTPUT DATA BIT 3" />
+    <PLC-EQP-SETTING no="234" code="X11CA" enable="true" name="OUTPUT DATA BIT 5" />
+    <PLC-EQP-SETTING no="235" code="X11CB" enable="true" name="OUTPUT DATA BIT 7" />
+    <PLC-EQP-SETTING no="236" code="X11CC" enable="true" name="OUTPUT RESERVE" />
+    <PLC-EQP-SETTING no="237" code="X11CD" enable="true" name="OUTPUT RESERVE" />
+    <PLC-EQP-SETTING no="238" code="X11CE" enable="true" name="ERROR" />
+    <PLC-EQP-SETTING no="239" code="X11CF" enable="true" name="BUSY" />
+    <PLC-EQP-SETTING no="240" code="X11D0" enable="true" name="" />
+    <PLC-EQP-SETTING no="241" code="X11D1" enable="true" name="" />
+    <PLC-EQP-SETTING no="242" code="X11D2" enable="true" name="" />
+    <PLC-EQP-SETTING no="243" code="X11D3" enable="true" name="" />
+    <PLC-EQP-SETTING no="244" code="X11D4" enable="true" name="" />
+    <PLC-EQP-SETTING no="245" code="X11D5" enable="true" name="" />
+    <PLC-EQP-SETTING no="246" code="X11D6" enable="true" name="" />
+    <PLC-EQP-SETTING no="247" code="X11D7" enable="true" name="" />
+    <PLC-EQP-SETTING no="248" code="X11D8" enable="true" name="" />
+    <PLC-EQP-SETTING no="249" code="X11D9" enable="true" name="" />
+    <PLC-EQP-SETTING no="250" code="X11DA" enable="true" name="" />
+    <PLC-EQP-SETTING no="251" code="X11DB" enable="true" name="" />
+    <PLC-EQP-SETTING no="252" code="X11DC" enable="true" name="" />
+    <PLC-EQP-SETTING no="253" code="X11DD" enable="true" name="" />
+    <PLC-EQP-SETTING no="254" code="X11DE" enable="true" name="" />
+    <PLC-EQP-SETTING no="255" code="X11DF" enable="true" name="" />
+    <PLC-EQP-SETTING no="256" code="Y1080" enable="true" name="EXPEND CLAMP UP DOWN" />
+    <PLC-EQP-SETTING no="257" code="Y1081" enable="true" name="REMOVE ROLLER UP DOWUN" />
+    <PLC-EQP-SETTING no="258" code="Y1082" enable="true" name="BONDONF ROLLER PRESSURE " />
+    <PLC-EQP-SETTING no="259" code="Y1083" enable="true" name="CENTER PIN UP DOWN" />
+    <PLC-EQP-SETTING no="260" code="Y1084" enable="true" name="RESERVED SOL1" />
+    <PLC-EQP-SETTING no="261" code="Y1085" enable="true" name="TAPE EDITER UP DOWN TOP" />
+    <PLC-EQP-SETTING no="262" code="Y1086" enable="true" name="TAPE EDITER UP DOWN BOTTOM" />
+    <PLC-EQP-SETTING no="263" code="Y1087" enable="true" name="SUPPLY FEED ROLLER UP DOWN" />
+    <PLC-EQP-SETTING no="264" code="Y1088" enable="true" name="USED FEED ROLLER UP DOWN" />
+    <PLC-EQP-SETTING no="265" code="Y1089" enable="true" name="REMOVE TENSION ROLLER UP DOWN" />
+    <PLC-EQP-SETTING no="266" code="Y108A" enable="true" name="USED ROLLER CLAMP FWD BWD" />
+    <PLC-EQP-SETTING no="267" code="Y108B" enable="true" name="RESERVED SOL2" />
+    <PLC-EQP-SETTING no="268" code="Y108C" enable="true" name="RESERVED SOL3" />
+    <PLC-EQP-SETTING no="269" code="Y108D" enable="true" name="CUTTER PRE-POSITION FWD BWD" />
+    <PLC-EQP-SETTING no="270" code="Y108E" enable="true" name="CUTTER COVER UP DOWN" />
+    <PLC-EQP-SETTING no="271" code="Y108F" enable="true" name="CUTTER ROTATION" />
+    <PLC-EQP-SETTING no="272" code="Y1090" enable="true" name="SURPORT ROLLER UP DOWN" />
+    <PLC-EQP-SETTING no="273" code="Y1091" enable="true" name="ROLLER POSITION CONVERSION 8INCH" />
+    <PLC-EQP-SETTING no="274" code="Y1092" enable="true" name="ROLLER POSITION CONVERSION 12INCH" />
+    <PLC-EQP-SETTING no="275" code="Y1093" enable="true" name="CASSETTE1 LATCH OPEN" />
+    <PLC-EQP-SETTING no="276" code="Y1094" enable="true" name="CASSETTE1 LATCH CLOSE" />
+    <PLC-EQP-SETTING no="277" code="Y1095" enable="true" name="CASSETTE1 MAPPING 8 INCH CONVERSION" />
+    <PLC-EQP-SETTING no="278" code="Y1096" enable="true" name="CASSETTE1 MAPPING 12INCH CONVERSION" />
+    <PLC-EQP-SETTING no="279" code="Y1097" enable="true" name="RESERVED SOL4" />
+    <PLC-EQP-SETTING no="280" code="Y1098" enable="true" name="CASSETTE2 LATCH OPEN" />
+    <PLC-EQP-SETTING no="281" code="Y1099" enable="true" name="CASSETTE2 LATCH CLOSE" />
+    <PLC-EQP-SETTING no="282" code="Y109A" enable="true" name="CASSETTE2 MAPPING 8 INCH CONVERSION" />
+    <PLC-EQP-SETTING no="283" code="Y109B" enable="true" name="CASSETTE2 MAPPING 12INCH CONVERSION" />
+    <PLC-EQP-SETTING no="284" code="Y109C" enable="true" name="RESERVED SOL5" />
+    <PLC-EQP-SETTING no="285" code="Y109D" enable="true" name="" />
+    <PLC-EQP-SETTING no="286" code="Y109E" enable="true" name="" />
+    <PLC-EQP-SETTING no="287" code="Y109F" enable="true" name="" />
+    <PLC-EQP-SETTING no="288" code="Y10A0" enable="true" name="CHUCK VACUUM ON" />
+    <PLC-EQP-SETTING no="289" code="Y10A1" enable="true" name="CHUCK VACUUM OFF" />
+    <PLC-EQP-SETTING no="290" code="Y10A2" enable="true" name="CHUCK VACUIUM PURGE" />
+    <PLC-EQP-SETTING no="291" code="Y10A3" enable="true" name="CHUCK TAPE VACUUM ON" />
+    <PLC-EQP-SETTING no="292" code="Y10A4" enable="true" name="CHCUK TAPE VACUUM OFF" />
+    <PLC-EQP-SETTING no="293" code="Y10A5" enable="true" name="CHUCK TAE VACUUM PURGE" />
+    <PLC-EQP-SETTING no="294" code="Y10A6" enable="true" name="CHUCK 3 PIN VACUUM ON" />
+    <PLC-EQP-SETTING no="295" code="Y10A7" enable="true" name="CHUCK 3 PIN VACUUM OFF" />
+    <PLC-EQP-SETTING no="296" code="Y10A8" enable="true" name="CHUCK 3 PIN VACUUM PURGE" />
+    <PLC-EQP-SETTING no="297" code="Y10A9" enable="true" name="CHUCK LOCK VACUUM ON" />
+    <PLC-EQP-SETTING no="298" code="Y10AA" enable="true" name="CHUCK LOCK VACUUM OFF" />
+    <PLC-EQP-SETTING no="299" code="Y10AB" enable="true" name="CHUCK LOCKL VACUUM PURGE" />
+    <PLC-EQP-SETTING no="300" code="Y10AC" enable="true" name="SUPPLY ROLLER LOCK" />
+    <PLC-EQP-SETTING no="301" code="Y10AD" enable="true" name="USED ROLLER LOCK" />
+    <PLC-EQP-SETTING no="302" code="Y10AE" enable="true" name="SOL FOUP LOADER IOIZER 2EA" />
+    <PLC-EQP-SETTING no="303" code="Y10AF" enable="true" name="SOL TOP SUPPLY AND USED INOIZER 2EA" />
+    <PLC-EQP-SETTING no="304" code="Y10B0" enable="true" name="SOL BOTTOM CHUCK IONIZER 2EA" />
+    <PLC-EQP-SETTING no="305" code="Y10B1" enable="true" name="SOL ALIGN IOIZER 2EA" />
+    <PLC-EQP-SETTING no="306" code="Y10B2" enable="true" name="SOL RESERVED 1EA" />
+    <PLC-EQP-SETTING no="307" code="Y10B3" enable="true" name="SUCTION AIR" />
+    <PLC-EQP-SETTING no="308" code="Y10B4" enable="true" name="CASSETTE1 COVER VACUUM ON/OFF" />
+    <PLC-EQP-SETTING no="309" code="Y10B5" enable="true" name="CASSETTE2 COVER VACUUM ON/OFF" />
+    <PLC-EQP-SETTING no="310" code="Y10B6" enable="true" name="" />
+    <PLC-EQP-SETTING no="311" code="Y10B7" enable="true" name="" />
+    <PLC-EQP-SETTING no="312" code="Y10B8" enable="true" name="" />
+    <PLC-EQP-SETTING no="313" code="Y10B9" enable="true" name="" />
+    <PLC-EQP-SETTING no="314" code="Y10BA" enable="true" name="" />
+    <PLC-EQP-SETTING no="315" code="Y10BB" enable="true" name="" />
+    <PLC-EQP-SETTING no="316" code="Y10BC" enable="true" name="" />
+    <PLC-EQP-SETTING no="317" code="Y10BD" enable="true" name="" />
+    <PLC-EQP-SETTING no="318" code="Y10BE" enable="true" name="" />
+    <PLC-EQP-SETTING no="319" code="Y10BF" enable="true" name="" />
+    <PLC-EQP-SETTING no="320" code="Y10C0" enable="true" name="RY03 HEATER#1 ON/OFF" />
+    <PLC-EQP-SETTING no="321" code="Y10C1" enable="true" name="RY04 HEATER#2 ON/OFF " />
+    <PLC-EQP-SETTING no="322" code="Y10C2" enable="true" name="RY05 HEATER#3 ON/OFF" />
+    <PLC-EQP-SETTING no="323" code="Y10C3" enable="true" name="RY10 SVD01 POWER RELAY" />
+    <PLC-EQP-SETTING no="324" code="Y10C4" enable="true" name="RY11 SVD02 POWER RELAY" />
+    <PLC-EQP-SETTING no="325" code="Y10C5" enable="true" name="RY12 SVD12 POWER RELAY" />
+    <PLC-EQP-SETTING no="326" code="Y10C6" enable="true" name="RY13 SVD03 POWER RELAY" />
+    <PLC-EQP-SETTING no="327" code="Y10C7" enable="true" name="RY14 SVD04 POWER RELAY" />
+    <PLC-EQP-SETTING no="328" code="Y10C8" enable="true" name="RY15 SVD05 POWER RELAY" />
+    <PLC-EQP-SETTING no="329" code="Y10C9" enable="true" name="RY16 SVD06 POWER RELAY" />
+    <PLC-EQP-SETTING no="330" code="Y10CA" enable="true" name="RY17 STD07 POWER RELAY" />
+    <PLC-EQP-SETTING no="331" code="Y10CB" enable="true" name="RY18 STD08 POWER RELAY" />
+    <PLC-EQP-SETTING no="332" code="Y10CC" enable="true" name="RY19 STD09 POWER RELAY" />
+    <PLC-EQP-SETTING no="333" code="Y10CD" enable="true" name="RY20 STD10 POWER RELAY" />
+    <PLC-EQP-SETTING no="334" code="Y10CE" enable="true" name="RY21 STD11 POEWR RELAY" />
+    <PLC-EQP-SETTING no="335" code="Y10CF" enable="true" name="" />
+    <PLC-EQP-SETTING no="336" code="Y10D0" enable="true" name="" />
+    <PLC-EQP-SETTING no="337" code="Y10D1" enable="true" name="RK01 CHCUK UP DOWN BREAK" />
+    <PLC-EQP-SETTING no="338" code="Y10D2" enable="true" name="RK02 CUTTER UP DOWN BREAK" />
+    <PLC-EQP-SETTING no="339" code="Y10D3" enable="true" name="RK03 LOAD PORT1 UP DOWN BREAK" />
+    <PLC-EQP-SETTING no="340" code="Y10D4" enable="true" name="RK04 LOAD PORT2 UP DOWN BREAK" />
+    <PLC-EQP-SETTING no="341" code="Y10D5" enable="true" name="RK05 TOWER LAMP RED" />
+    <PLC-EQP-SETTING no="342" code="Y10D6" enable="true" name="RK06 TOWER LAMP WHITE" />
+    <PLC-EQP-SETTING no="343" code="Y10D7" enable="true" name="RK07 TOWER LAMP GREEN" />
+    <PLC-EQP-SETTING no="344" code="Y10D8" enable="true" name="RK08 TOWER LAMP YELLOW" />
+    <PLC-EQP-SETTING no="345" code="Y10D9" enable="true" name="RK09 BZ SOUND1" />
+    <PLC-EQP-SETTING no="346" code="Y10DA" enable="true" name="RK10 BZ SOUND2" />
+    <PLC-EQP-SETTING no="347" code="Y10DB" enable="true" name="RK11 BZ SOUND3" />
+    <PLC-EQP-SETTING no="348" code="Y10DC" enable="true" name="RK12 BZ SOUND4" />
+    <PLC-EQP-SETTING no="349" code="Y10DD" enable="true" name="LIGHT POWER ON OFF RY" />
+    <PLC-EQP-SETTING no="350" code="Y10DE" enable="true" name="" />
+    <PLC-EQP-SETTING no="351" code="Y10DF" enable="true" name="" />
+    <PLC-EQP-SETTING no="352" code="Y10E0" enable="true" name="IOIZER #1 Power" />
+    <PLC-EQP-SETTING no="353" code="Y10E1" enable="true" name="IOIZER #2 Power" />
+    <PLC-EQP-SETTING no="354" code="Y10E2" enable="true" name="IOIZER #3 Power" />
+    <PLC-EQP-SETTING no="355" code="Y10E3" enable="true" name="IOIZER #4 Power" />
+    <PLC-EQP-SETTING no="356" code="Y10E4" enable="true" name="IOIZER #5 Power" />
+    <PLC-EQP-SETTING no="357" code="Y10E5" enable="true" name="IOIZER #6 Power" />
+    <PLC-EQP-SETTING no="358" code="Y10E6" enable="true" name="IOIZER #7 Power" />
+    <PLC-EQP-SETTING no="359" code="Y10E7" enable="true" name="IOIZER #8 Power" />
+    <PLC-EQP-SETTING no="360" code="Y10E8" enable="true" name="" />
+    <PLC-EQP-SETTING no="361" code="Y10E9" enable="true" name="" />
+    <PLC-EQP-SETTING no="362" code="Y10EA" enable="true" name="STD1 MOTOR ON" />
+    <PLC-EQP-SETTING no="363" code="Y10EB" enable="true" name="STD2 MOTOR ON" />
+    <PLC-EQP-SETTING no="364" code="Y10EC" enable="true" name="STD3 MOTOR ON" />
+    <PLC-EQP-SETTING no="365" code="Y10ED" enable="true" name="STD4 MOTOR ON" />
+    <PLC-EQP-SETTING no="366" code="Y10EE" enable="true" name="STD5 MOTOR ON" />
+    <PLC-EQP-SETTING no="367" code="Y10EF" enable="true" name="" />
+    <PLC-EQP-SETTING no="368" code="Y10F0" enable="true" name="Robot Emrergecy Stop (EMO)" />
+    <PLC-EQP-SETTING no="369" code="Y10F1" enable="true" name="Robot External Remot On(REM)" />
+    <PLC-EQP-SETTING no="370" code="Y10F2" enable="true" name="" />
+    <PLC-EQP-SETTING no="371" code="Y10F3" enable="true" name="" />
+    <PLC-EQP-SETTING no="372" code="Y10F4" enable="true" name="RY22 TM#1 POWER ON" />
+    <PLC-EQP-SETTING no="373" code="Y10F5" enable="true" name="TM#1 CW" />
+    <PLC-EQP-SETTING no="374" code="Y10F6" enable="true" name="TM#1 CCW" />
+    <PLC-EQP-SETTING no="375" code="Y10F7" enable="true" name="TM#1 INT/EXT" />
+    <PLC-EQP-SETTING no="376" code="Y10F8" enable="true" name="TM#1 ALARM RESET" />
+    <PLC-EQP-SETTING no="377" code="Y10F9" enable="true" name="RY23 TM#2 POWER ON" />
+    <PLC-EQP-SETTING no="378" code="Y10FA" enable="true" name="TM#2 CW" />
+    <PLC-EQP-SETTING no="379" code="Y10FB" enable="true" name="TM#2 CCW" />
+    <PLC-EQP-SETTING no="380" code="Y10FC" enable="true" name="TM#2 INT/EXT" />
+    <PLC-EQP-SETTING no="381" code="Y10FD" enable="true" name="TM#2 ALARM RESET" />
+    <PLC-EQP-SETTING no="382" code="Y10FE" enable="true" name="" />
+    <PLC-EQP-SETTING no="383" code="Y10FF" enable="true" name="" />
+    <PLC-EQP-SETTING no="384" code="Y1140" enable="true" name="LOAD PORT1 PRESENCE PL" />
+    <PLC-EQP-SETTING no="385" code="Y1141" enable="true" name="LOAD PORT1 PLACEMENT PL" />
+    <PLC-EQP-SETTING no="386" code="Y1142" enable="true" name="LOAD PORT1 AUTO PL" />
+    <PLC-EQP-SETTING no="387" code="Y1143" enable="true" name="LOAD PORT1 LOAD PL" />
+    <PLC-EQP-SETTING no="388" code="Y1144" enable="true" name="LOAD PORT1 UNLOAD PL" />
+    <PLC-EQP-SETTING no="389" code="Y1145" enable="true" name="LOAD PORT1 ALARM PL" />
+    <PLC-EQP-SETTING no="390" code="Y1146" enable="true" name="LOAD PORT1 RESERVE PL" />
+    <PLC-EQP-SETTING no="391" code="Y1147" enable="true" name="LOAD PORT1 CLAMP CW" />
+    <PLC-EQP-SETTING no="392" code="Y1148" enable="true" name="LOAD PORT1 CLAMP CCW" />
+    <PLC-EQP-SETTING no="393" code="Y1149" enable="true" name="LOAD PORT1 STAGE CW" />
+    <PLC-EQP-SETTING no="394" code="Y114A" enable="true" name="LOAD PORT1 STAGE CCW" />
+    <PLC-EQP-SETTING no="395" code="Y114B" enable="true" name="LOAD PORT1 COVER CW" />
+    <PLC-EQP-SETTING no="396" code="Y114C" enable="true" name="LOAD PORT1 COVER CCW" />
+    <PLC-EQP-SETTING no="397" code="Y114D" enable="true" name="LOAD PORT1 MAP CW" />
+    <PLC-EQP-SETTING no="398" code="Y114E" enable="true" name="LOAD PORT1 MAP CCW" />
+    <PLC-EQP-SETTING no="399" code="Y114F" enable="true" name="" />
+    <PLC-EQP-SETTING no="400" code="Y1150" enable="true" name="" />
+    <PLC-EQP-SETTING no="401" code="Y1151" enable="true" name="" />
+    <PLC-EQP-SETTING no="402" code="Y1152" enable="true" name="" />
+    <PLC-EQP-SETTING no="403" code="Y1153" enable="true" name="" />
+    <PLC-EQP-SETTING no="404" code="Y1154" enable="true" name="" />
+    <PLC-EQP-SETTING no="405" code="Y1155" enable="true" name="" />
+    <PLC-EQP-SETTING no="406" code="Y1156" enable="true" name="" />
+    <PLC-EQP-SETTING no="407" code="Y1157" enable="true" name="" />
+    <PLC-EQP-SETTING no="408" code="Y1158" enable="true" name="" />
+    <PLC-EQP-SETTING no="409" code="Y1159" enable="true" name="" />
+    <PLC-EQP-SETTING no="410" code="Y115A" enable="true" name="" />
+    <PLC-EQP-SETTING no="411" code="Y115B" enable="true" name="" />
+    <PLC-EQP-SETTING no="412" code="Y115C" enable="true" name="" />
+    <PLC-EQP-SETTING no="413" code="Y115D" enable="true" name="" />
+    <PLC-EQP-SETTING no="414" code="Y115E" enable="true" name="" />
+    <PLC-EQP-SETTING no="415" code="Y115F" enable="true" name="" />
+    <PLC-EQP-SETTING no="416" code="Y1160" enable="true" name="LOAD Port2 PRESENCE PL" />
+    <PLC-EQP-SETTING no="417" code="Y1161" enable="true" name="LOAD Port2 PLACEMENT PL" />
+    <PLC-EQP-SETTING no="418" code="Y1162" enable="true" name="LOAD Port2 AUTO PL" />
+    <PLC-EQP-SETTING no="419" code="Y1163" enable="true" name="LOAD Port2 LOAD PL" />
+    <PLC-EQP-SETTING no="420" code="Y1164" enable="true" name="LOAD Port2 UNLOAD PL" />
+    <PLC-EQP-SETTING no="421" code="Y1165" enable="true" name="LOAD Port2 ALARM PL" />
+    <PLC-EQP-SETTING no="422" code="Y1166" enable="true" name="LOAD Port2 RESERVE PL" />
+    <PLC-EQP-SETTING no="423" code="Y1167" enable="true" name="LOAD Port2 CLAMP CW" />
+    <PLC-EQP-SETTING no="424" code="Y1168" enable="true" name="LOAD Port2 CLAMP CCW" />
+    <PLC-EQP-SETTING no="425" code="Y1169" enable="true" name="LOAD Port2 STAGE CW" />
+    <PLC-EQP-SETTING no="426" code="Y116A" enable="true" name="LOAD Port2 STAGE CCW" />
+    <PLC-EQP-SETTING no="427" code="Y116B" enable="true" name="LOAD Port2 COVER CW" />
+    <PLC-EQP-SETTING no="428" code="Y116C" enable="true" name="LOAD Port2 COVER CCW" />
+    <PLC-EQP-SETTING no="429" code="Y116D" enable="true" name="LOAD Port2 MAP CW" />
+    <PLC-EQP-SETTING no="430" code="Y116E" enable="true" name="LOAD Port2 MAP CCW" />
+    <PLC-EQP-SETTING no="431" code="Y116F" enable="true" name="" />
+    <PLC-EQP-SETTING no="432" code="Y1170" enable="true" name="INPUT DATA BIT 0" />
+    <PLC-EQP-SETTING no="433" code="Y1171" enable="true" name="INPUT DATA BIT 2" />
+    <PLC-EQP-SETTING no="434" code="Y1172" enable="true" name="INPUT DATA BIT 4" />
+    <PLC-EQP-SETTING no="435" code="Y1173" enable="true" name="INPUT DATA BIT 6" />
+    <PLC-EQP-SETTING no="436" code="Y1174" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="437" code="Y1175" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="438" code="Y1176" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="439" code="Y1177" enable="true" name="STROBE" />
+    <PLC-EQP-SETTING no="440" code="Y1178" enable="true" name="INPUT DATA BIT 1" />
+    <PLC-EQP-SETTING no="441" code="Y1179" enable="true" name="INPUT DATA BIT 3" />
+    <PLC-EQP-SETTING no="442" code="Y117A" enable="true" name="INPUT DATA BIT 5" />
+    <PLC-EQP-SETTING no="443" code="Y117B" enable="true" name="INPUT DATA BIT 7" />
+    <PLC-EQP-SETTING no="444" code="Y117C" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="445" code="Y117D" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="446" code="Y117E" enable="true" name="INPUT RESERVE" />
+    <PLC-EQP-SETTING no="447" code="Y117F" enable="true" name="ALARM STOP" />
+    <PLC-EQP-SETTING no="448" code="Y11A0" enable="true" name="" />
+    <PLC-EQP-SETTING no="449" code="Y11A1" enable="true" name="" />
+    <PLC-EQP-SETTING no="450" code="Y11A2" enable="true" name="" />
+    <PLC-EQP-SETTING no="451" code="Y11A3" enable="true" name="" />
+    <PLC-EQP-SETTING no="452" code="Y11A4" enable="true" name="" />
+    <PLC-EQP-SETTING no="453" code="Y11A5" enable="true" name="" />
+    <PLC-EQP-SETTING no="454" code="Y11A6" enable="true" name="" />
+    <PLC-EQP-SETTING no="455" code="Y11A7" enable="true" name="" />
+    <PLC-EQP-SETTING no="456" code="Y11A8" enable="true" name="" />
+    <PLC-EQP-SETTING no="457" code="Y11A9" enable="true" name="" />
+    <PLC-EQP-SETTING no="458" code="Y11AA" enable="true" name="" />
+    <PLC-EQP-SETTING no="459" code="Y11AB" enable="true" name="" />
+    <PLC-EQP-SETTING no="460" code="Y11AC" enable="true" name="" />
+    <PLC-EQP-SETTING no="461" code="Y11AD" enable="true" name="" />
+    <PLC-EQP-SETTING no="462" code="Y11AE" enable="true" name="" />
+    <PLC-EQP-SETTING no="463" code="Y11AF" enable="true" name="" />
+    <PLC-EQP-SETTING no="464" code="Y11B0" enable="true" name="INPUT DATA BIT 0" />
+    <PLC-EQP-SETTING no="465" code="Y11B1" enable="true" name="INPUT DATA BIT 2" />
+    <PLC-EQP-SETTING no="466" code="Y11B2" enable="true" name="INPUT DATA BIT 4" />
+    <PLC-EQP-SETTING no="467" code="Y11B3" enable="true" name="INPUT DATA BIT 6" />
+    <PLC-EQP-SETTING no="468" code="Y11B4" enable="true" name="ERROR RESET" />
+    <PLC-EQP-SETTING no="469" code="Y11B5" enable="true" name="INPUT DATA BIT 10" />
+    <PLC-EQP-SETTING no="470" code="Y11B6" enable="true" name="INPUT DATA BIT 12" />
+    <PLC-EQP-SETTING no="471" code="Y11B7" enable="true" name="STROBE" />
+    <PLC-EQP-SETTING no="472" code="Y11B8" enable="true" name="INPUT DATA BIT 1" />
+    <PLC-EQP-SETTING no="473" code="Y11B9" enable="true" name="INPUT DATA BIT 3" />
+    <PLC-EQP-SETTING no="474" code="Y11BA" enable="true" name="INPUT DATA BIT 5" />
+    <PLC-EQP-SETTING no="475" code="Y11BB" enable="true" name="INPUT DATA BIT 7" />
+    <PLC-EQP-SETTING no="476" code="Y11BC" enable="true" name="ALARM STOP" />
+    <PLC-EQP-SETTING no="477" code="Y11BD" enable="true" name="INPUT DATA BIT 11" />
+    <PLC-EQP-SETTING no="478" code="Y11BE" enable="true" name="INPUT DATA BIT 13" />
+    <PLC-EQP-SETTING no="479" code="Y11BF" enable="true" name="INPUT DATA BIT 15" />
+  </PLC-EQP-SETTINGS>
+  <PLC-EQP-D-SETTINGS>
+    <PLC-EQP-D-SETTING no="0" code="W2100" enable="true" name="AX1-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="2" code="W2102" enable="true" name="AX1-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="4" code="W2104" enable="true" name="AX1-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="6" code="W2106" enable="true" name="AX1-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="8" code="W2108" enable="true" name="AX1-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="10" code="W210A" enable="true" name="AX1-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="12" code="W210C" enable="true" name="AX1-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="14" code="W210E" enable="true" name="AX1-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="16" code="W2110" enable="true" name="AX1-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="18" code="W2112" enable="true" name="AX1-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="20" code="W2114" enable="true" name="AX1-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="22" code="W2116" enable="true" name="AX1-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="24" code="W2118" enable="true" name="AX1-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="26" code="W211A" enable="true" name="AX1-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="28" code="W211C" enable="true" name="AX1-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="30" code="W211E" enable="true" name="AX1-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="32" code="W2120" enable="true" name="AX1-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="34" code="W2122" enable="true" name="AX1-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="36" code="W2124" enable="true" name="AX1-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="38" code="W2126" enable="true" name="AX1-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="40" code="W2128" enable="true" name="AX2-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="42" code="W212A" enable="true" name="AX2-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="44" code="W212C" enable="true" name="AX2-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="46" code="W212E" enable="true" name="AX2-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="48" code="W2130" enable="true" name="AX2-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="50" code="W2132" enable="true" name="AX2-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="52" code="W2134" enable="true" name="AX2-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="54" code="W2136" enable="true" name="AX2-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="56" code="W2138" enable="true" name="AX2-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="58" code="W213A" enable="true" name="AX2-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="60" code="W213C" enable="true" name="AX2-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="62" code="W213E" enable="true" name="AX2-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="64" code="W2140" enable="true" name="AX2-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="66" code="W2142" enable="true" name="AX2-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="68" code="W2144" enable="true" name="AX2-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="70" code="W2146" enable="true" name="AX2-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="72" code="W2148" enable="true" name="AX2-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="74" code="W214A" enable="true" name="AX2-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="76" code="W214C" enable="true" name="AX2-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="78" code="W214E" enable="true" name="AX2-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="80" code="W2150" enable="true" name="AX3-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="82" code="W2152" enable="true" name="AX3-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="84" code="W2154" enable="true" name="AX3-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="86" code="W2156" enable="true" name="AX3-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="88" code="W2158" enable="true" name="AX3-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="90" code="W215A" enable="true" name="AX3-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="92" code="W215C" enable="true" name="AX3-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="94" code="W215E" enable="true" name="AX3-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="96" code="W2160" enable="true" name="AX3-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="98" code="W2162" enable="true" name="AX3-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="100" code="W2164" enable="true" name="AX3-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="102" code="W2166" enable="true" name="AX3-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="104" code="W2168" enable="true" name="AX3-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="106" code="W216A" enable="true" name="AX3-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="108" code="W216C" enable="true" name="AX3-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="110" code="W216E" enable="true" name="AX3-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="112" code="W2170" enable="true" name="AX3-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="114" code="W2172" enable="true" name="AX3-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="116" code="W2174" enable="true" name="AX3-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="118" code="W2176" enable="true" name="AX3-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="120" code="W2178" enable="true" name="AX4-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="122" code="W217A" enable="true" name="AX4-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="124" code="W217C" enable="true" name="AX4-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="126" code="W217E" enable="true" name="AX4-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="128" code="W2180" enable="true" name="AX4-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="130" code="W2182" enable="true" name="AX4-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="132" code="W2184" enable="true" name="AX4-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="134" code="W2186" enable="true" name="AX4-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="136" code="W2188" enable="true" name="AX4-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="138" code="W218A" enable="true" name="AX4-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="140" code="W218C" enable="true" name="AX4-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="142" code="W218E" enable="true" name="AX4-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="144" code="W2190" enable="true" name="AX4-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="146" code="W2192" enable="true" name="AX4-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="148" code="W2194" enable="true" name="AX4-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="150" code="W2196" enable="true" name="AX4-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="152" code="W2198" enable="true" name="AX4-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="154" code="W219A" enable="true" name="AX4-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="156" code="W219C" enable="true" name="AX4-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="158" code="W219E" enable="true" name="AX4-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="160" code="W21A0" enable="true" name="AX5-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="162" code="W21A2" enable="true" name="AX5-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="164" code="W21A4" enable="true" name="AX5-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="166" code="W21A6" enable="true" name="AX5-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="168" code="W21A8" enable="true" name="AX5-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="170" code="W21AA" enable="true" name="AX5-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="172" code="W21AC" enable="true" name="AX5-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="174" code="W21AE" enable="true" name="AX5-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="176" code="W21B0" enable="true" name="AX5-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="178" code="W21B2" enable="true" name="AX5-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="180" code="W21B4" enable="true" name="AX5-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="182" code="W21B6" enable="true" name="AX5-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="184" code="W21B8" enable="true" name="AX5-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="186" code="W21BA" enable="true" name="AX5-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="188" code="W21BC" enable="true" name="AX5-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="190" code="W21BE" enable="true" name="AX5-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="192" code="W21C0" enable="true" name="AX5-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="194" code="W21C2" enable="true" name="AX5-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="196" code="W21C4" enable="true" name="AX5-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="198" code="W21C6" enable="true" name="AX5-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="200" code="W21C8" enable="true" name="AX6-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="202" code="W21CA" enable="true" name="AX6-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="204" code="W21CC" enable="true" name="AX6-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="206" code="W21CE" enable="true" name="AX6-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="208" code="W21D0" enable="true" name="AX6-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="210" code="W21D2" enable="true" name="AX6-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="212" code="W21D4" enable="true" name="AX6-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="214" code="W21D6" enable="true" name="AX6-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="216" code="W21D8" enable="true" name="AX6-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="218" code="W21DA" enable="true" name="AX6-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="220" code="W21DC" enable="true" name="AX6-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="222" code="W21DE" enable="true" name="AX6-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="224" code="W21E0" enable="true" name="AX6-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="226" code="W21E2" enable="true" name="AX6-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="228" code="W21E4" enable="true" name="AX6-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="230" code="W21E6" enable="true" name="AX6-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="232" code="W21E8" enable="true" name="AX6-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="234" code="W21EA" enable="true" name="AX6-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="236" code="W21EC" enable="true" name="AX6-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="238" code="W21EE" enable="true" name="AX6-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="240" code="W21F0" enable="true" name="AX7-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="242" code="W21F2" enable="true" name="AX7-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="244" code="W21F4" enable="true" name="AX7-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="246" code="W21F6" enable="true" name="AX7-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="248" code="W21F8" enable="true" name="AX7-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="250" code="W21FA" enable="true" name="AX7-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="252" code="W21FC" enable="true" name="AX7-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="254" code="W21FE" enable="true" name="AX7-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="256" code="W2200" enable="true" name="AX7-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="258" code="W2202" enable="true" name="AX7-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="260" code="W2204" enable="true" name="AX7-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="262" code="W2206" enable="true" name="AX7-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="264" code="W2208" enable="true" name="AX7-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="266" code="W220A" enable="true" name="AX7-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="268" code="W220C" enable="true" name="AX7-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="270" code="W220E" enable="true" name="AX7-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="272" code="W2210" enable="true" name="AX7-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="274" code="W2212" enable="true" name="AX7-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="276" code="W2214" enable="true" name="AX7-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="278" code="W2216" enable="true" name="AX7-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="280" code="W2218" enable="true" name="AX8-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="282" code="W221A" enable="true" name="AX8-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="284" code="W221C" enable="true" name="AX8-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="286" code="W221E" enable="true" name="AX8-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="288" code="W2220" enable="true" name="AX8-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="290" code="W2222" enable="true" name="AX8-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="292" code="W2224" enable="true" name="AX8-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="294" code="W2226" enable="true" name="AX8-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="296" code="W2228" enable="true" name="AX8-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="298" code="W222A" enable="true" name="AX8-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="300" code="W222C" enable="true" name="AX8-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="302" code="W222E" enable="true" name="AX8-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="304" code="W2230" enable="true" name="AX8-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="306" code="W2232" enable="true" name="AX8-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="308" code="W2234" enable="true" name="AX8-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="310" code="W2236" enable="true" name="AX8-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="312" code="W2238" enable="true" name="AX8-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="314" code="W223A" enable="true" name="AX8-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="316" code="W223C" enable="true" name="AX8-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="318" code="W223E" enable="true" name="AX8-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="320" code="W2240" enable="true" name="AX9-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="322" code="W2242" enable="true" name="AX9-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="324" code="W2244" enable="true" name="AX9-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="326" code="W2246" enable="true" name="AX9-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="328" code="W2248" enable="true" name="AX9-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="330" code="W224A" enable="true" name="AX9-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="332" code="W224C" enable="true" name="AX9-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="334" code="W224E" enable="true" name="AX9-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="336" code="W2250" enable="true" name="AX9-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="338" code="W2252" enable="true" name="AX9-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="340" code="W2254" enable="true" name="AX9-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="342" code="W2256" enable="true" name="AX9-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="344" code="W2258" enable="true" name="AX9-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="346" code="W225A" enable="true" name="AX9-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="348" code="W225C" enable="true" name="AX9-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="350" code="W225E" enable="true" name="AX9-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="352" code="W2260" enable="true" name="AX9-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="354" code="W2262" enable="true" name="AX9-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="356" code="W2264" enable="true" name="AX9-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="358" code="W2266" enable="true" name="AX9-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="360" code="W2268" enable="true" name="AX10-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="362" code="W226A" enable="true" name="AX10-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="364" code="W226C" enable="true" name="AX10-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="366" code="W226E" enable="true" name="AX10-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="368" code="W2270" enable="true" name="AX10-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="370" code="W2272" enable="true" name="AX10-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="372" code="W2274" enable="true" name="AX10-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="374" code="W2276" enable="true" name="AX10-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="376" code="W2278" enable="true" name="AX10-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="378" code="W227A" enable="true" name="AX10-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="380" code="W227C" enable="true" name="AX10-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="382" code="W227E" enable="true" name="AX10-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="384" code="W2280" enable="true" name="AX10-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="386" code="W2282" enable="true" name="AX10-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="388" code="W2284" enable="true" name="AX10-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="390" code="W2286" enable="true" name="AX10-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="392" code="W2288" enable="true" name="AX10-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="394" code="W228A" enable="true" name="AX10-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="396" code="W228C" enable="true" name="AX10-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="398" code="W228E" enable="true" name="AX10-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="400" code="W2290" enable="true" name="AX11-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="402" code="W2292" enable="true" name="AX11-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="404" code="W2294" enable="true" name="AX11-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="406" code="W2296" enable="true" name="AX11-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="408" code="W2298" enable="true" name="AX11-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="410" code="W229A" enable="true" name="AX11-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="412" code="W229C" enable="true" name="AX11-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="414" code="W229E" enable="true" name="AX11-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="416" code="W22A0" enable="true" name="AX11-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="418" code="W22A2" enable="true" name="AX11-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="420" code="W22A4" enable="true" name="AX11-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="422" code="W22A6" enable="true" name="AX11-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="424" code="W22A8" enable="true" name="AX11-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="426" code="W22AA" enable="true" name="AX11-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="428" code="W22AC" enable="true" name="AX11-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="430" code="W22AE" enable="true" name="AX11-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="432" code="W22B0" enable="true" name="AX11-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="434" code="W22B2" enable="true" name="AX11-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="436" code="W22B4" enable="true" name="AX11-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="438" code="W22B6" enable="true" name="AX11-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="440" code="W22B8" enable="true" name="AX12-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="442" code="W22BA" enable="true" name="AX12-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="444" code="W22BC" enable="true" name="AX12-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="446" code="W22BE" enable="true" name="AX12-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="448" code="W22C0" enable="true" name="AX12-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="450" code="W22C2" enable="true" name="AX12-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="452" code="W22C4" enable="true" name="AX12-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="454" code="W22C6" enable="true" name="AX12-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="456" code="W22C8" enable="true" name="AX12-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="458" code="W22CA" enable="true" name="AX12-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="460" code="W22CC" enable="true" name="AX12-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="462" code="W22CE" enable="true" name="AX12-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="464" code="W22D0" enable="true" name="AX12-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="466" code="W22D2" enable="true" name="AX12-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="468" code="W22D4" enable="true" name="AX12-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="470" code="W22D6" enable="true" name="AX12-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="472" code="W22D8" enable="true" name="AX12-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="474" code="W22DA" enable="true" name="AX12-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="476" code="W22DC" enable="true" name="AX12-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="478" code="W22DE" enable="true" name="AX12-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="480" code="W22E0" enable="true" name="AX13-POSTION DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="482" code="W22E2" enable="true" name="AX13-POSTION DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="484" code="W22E4" enable="true" name="AX13-POSTION DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="486" code="W22E6" enable="true" name="AX13-POSTION DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="488" code="W22E8" enable="true" name="AX13-POSTION DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="490" code="W22EA" enable="true" name="AX13-POSTION DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="492" code="W22EC" enable="true" name="AX13-POSTION DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="494" code="W22EE" enable="true" name="AX13-POSTION DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="496" code="W22F0" enable="true" name="AX13-POSTION DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="498" code="W22F2" enable="true" name="AX13-POSTION DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="500" code="W22F4" enable="true" name="AX13-SPEED DATA1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="502" code="W22F6" enable="true" name="AX13-SPEED DATA2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="504" code="W22F8" enable="true" name="AX13-SPEED DATA3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="506" code="W22FA" enable="true" name="AX13-SPEED DATA4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="508" code="W22FC" enable="true" name="AX13-SPEED DATA5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="510" code="W22FE" enable="true" name="AX13-SPEED DATA6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="512" code="W2300" enable="true" name="AX13-SPEED DATA7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="514" code="W2302" enable="true" name="AX13-SPEED DATA8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="516" code="W2304" enable="true" name="AX13-SPEED DATA9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="518" code="W2306" enable="true" name="AX13-SPEED DATA10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1000" code="W2900" enable="true" name="Towerlamp Select _ Auto" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1001" code="W2901" enable="true" name="Towerlamp Select _ Error" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1002" code="W2902" enable="true" name="Towerlamp Select _ Workend" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1003" code="W2903" enable="true" name="Towerlamp Select _ Stand By" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1004" code="W2904" enable="true" name="Towerlamp Select _ Mapping End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1005" code="W2905" enable="true" name="Towerlamp Select _ Cassette End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1006" code="W2906" enable="true" name="Buzzer Select _ Test Shout" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1007" code="W2907" enable="true" name="Buzzer Select _ CST End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1008" code="W2908" enable="true" name="Buzzer Select _ Warnning" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1009" code="W2909" enable="true" name="Buzzer Select _ Error" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1010" code="W290A" enable="true" name="Buzzer Select _ Cassette End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1011" code="W290B" enable="true" name="Buzzer Select _ Work End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1012" code="W290C" enable="true" name="Buzzer Select _ Mapping End" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1013" code="W290D" enable="true" name="Door Lock Select#1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1014" code="W290E" enable="true" name="Door Lock Select#2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1015" code="W290F" enable="true" name="Door Lock Select#3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1016" code="W2910" enable="true" name="Door Lock Select#4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1017" code="W2911" enable="true" name="Door Lock Select#5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1018" code="W2912" enable="true" name="Door Lock Select#6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1019" code="W2913" enable="true" name="Door Lock Select#7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1020" code="W2914" enable="true" name="Door Lock Select#8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1021" code="W2915" enable="true" name="Door Lock Select#9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1022" code="W2916" enable="true" name="Door Lock Select#10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1023" code="W2917" enable="true" name="Ionizer Select #1" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1024" code="W2918" enable="true" name="Ionizer Select #2" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1025" code="W2919" enable="true" name="Ionizer Select #3" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1026" code="W291A" enable="true" name="Ionizer Select #4" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1027" code="W291B" enable="true" name="Ionizer Select #5" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1028" code="W291C" enable="true" name="Ionizer Select #6" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1029" code="W291D" enable="true" name="Ionizer Select #7" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1030" code="W291E" enable="true" name="Ionizer Select #8" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1031" code="W291F" enable="true" name="Ionizer Select #9" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1032" code="W2920" enable="true" name="Ionizer Select #10" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1033" code="W2921" enable="true" name="Align Retry Counter " minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1034" code="W2922" enable="true" name="Align Unload Degree" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1035" code="W2923" enable="true" name="CHUCK SV TEMP" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1036" code="W2924" enable="true" name="CUTTER SV TEMP" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1037" code="W2925" enable="true" name="ROLLER SV TEMP" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1038" code="W2926" enable="true" name="RESERVED" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1039" code="W2927" enable="true" name="RESERVED" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1040" code="W2928" enable="true" name="AX1Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1041" code="W2929" enable="true" name="AX1Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1042" code="W292A" enable="true" name="AX2Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1043" code="W292B" enable="true" name="AX2Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1044" code="W292C" enable="true" name="AX3Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1045" code="W292D" enable="true" name="AX3Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1046" code="W292E" enable="true" name="AX4Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1047" code="W292F" enable="true" name="AX4Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1048" code="W2930" enable="true" name="AX5Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1049" code="W2931" enable="true" name="AX5Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1050" code="W2932" enable="true" name="AX6Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1051" code="W2933" enable="true" name="AX6Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1052" code="W2934" enable="true" name="AX7Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1053" code="W2935" enable="true" name="AX7Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1054" code="W2936" enable="true" name="AX8Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1055" code="W2937" enable="true" name="AX8Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1056" code="W2938" enable="true" name="AX9Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1057" code="W2939" enable="true" name="AX9Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1058" code="W293A" enable="true" name="AX10Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1059" code="W293B" enable="true" name="AX10Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1060" code="W293C" enable="true" name="AX11Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1061" code="W293D" enable="true" name="AX11Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1062" code="W293E" enable="true" name="AX12Position No(For Posion Move)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1063" code="W293F" enable="true" name="AX12Jog Speed (0 :Low 1:Midium 2:High)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1064" code="W2940" enable="true" name="12 Normal Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1065" code="W2941" enable="true" name="12 Normal Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1066" code="W2942" enable="true" name="12 DSC Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1067" code="W2943" enable="true" name="12 DSC Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1068" code="W2944" enable="true" name="8 Normal Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1069" code="W2945" enable="true" name="8 Normal Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1070" code="W2946" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1071" code="W2947" enable="true" name="Cutter Count(SV）" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1072" code="W2948" enable="true" name="Cutter Knife Count" minEnable="true" min="0" maxEnable="true" max="5" />
+    <PLC-EQP-D-SETTING no="1073" code="W2949" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1074" code="W294A" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1075" code="W294B" enable="true" name="Long Time Feed" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1076" code="W294C" enable="true" name="Cutter Down Offset" minEnable="true" min="0.1" maxEnable="true" max="1" />
+    <PLC-EQP-D-SETTING no="1077" code="W294D" enable="true" name="Chuck Clean Count(SV)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1078" code="W294E" enable="true" name="CHUCK OFFSET TEMP SV" minEnable="true" min="-100" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1079" code="W294F" enable="true" name="CUTTER OFFSET TEMP SV" minEnable="true" min="-100" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1080" code="W2950" enable="true" name="ROLLER OFFSET TEMP SV" minEnable="true" min="-100" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1081" code="W2951" enable="true" name="Load Cell Weight Over" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1082" code="W2952" enable="true" name="Dry Run Mode" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1083" code="W2953" enable="true" name="Chuck Table Sensor Skip(Teaching)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1084" code="W2954" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1085" code="W2955" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1086" code="W2956" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1087" code="W2957" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1088" code="W2958" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1089" code="W2959" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1090" code="W295A" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1091" code="W295B" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1092" code="W295C" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1093" code="W295D" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1094" code="W295E" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1095" code="W295F" enable="true" name="" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1096" code="W2960" enable="true" name="12 Normal Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1097" code="W2961" enable="true" name="12 Normal Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1098" code="W2962" enable="true" name="12 DSC Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1099" code="W2963" enable="true" name="12 DSC Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1100" code="W2964" enable="true" name="8 Normal Slot" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1101" code="W2965" enable="true" name="8 Normal Pitch(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1102" code="W2966" enable="true" name="MAP CEHCK" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1103" code="W2967" enable="true" name="Cutter Count (SV)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1104" code="W2968" enable="true" name="Cutter Knife Count" minEnable="true" min="0" maxEnable="true" max="5" />
+    <PLC-EQP-D-SETTING no="1105" code="W2969" enable="true" name="PORT MAP DATA(Upper)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1106" code="W296A" enable="true" name="PORT MAP DATA(Lower)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1107" code="W296B" enable="true" name="Long Time Feed " minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1108" code="W296C" enable="true" name="Cutter Knife Correction(mm)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1109" code="W296D" enable="true" name="Chuck Clean Count(SV)" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1110" code="W296E" enable="true" name="Chuck Temp Offset" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1111" code="W296F" enable="true" name="Cuttet Temp Offset" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1112" code="W2970" enable="true" name="Bond Rol Temp Offset" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1113" code="W2971" enable="true" name="Loadcell Weight Over" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1114" code="W2972" enable="true" name="Dry Run Mode" minEnable="true" min="0" maxEnable="true" max="8000" />
+    <PLC-EQP-D-SETTING no="1115" code="W2973" enable="true" name="Chuck Table Sensor Skip(Teaching)" minEnable="true" min="0" maxEnable="true" max="8000" />
+	<PLC-EQP-D-SETTING no="1116" code="W2974" enable="true" name="Start Free Feeding Time(s)" minEnable="true" min="0" maxEnable="true" max="8000" />
+	<PLC-EQP-D-SETTING no="1117" code="W2975" enable="true" name="Cutter Down Use/Not Use" minEnable="true" min="0" maxEnable="true" max="8000" />
+	<PLC-EQP-D-SETTING no="1118" code="W2976" enable="true" name="Cutter pre-alarm settings" minEnable="true" min="0" maxEnable="true" max="8000" />
+	<PLC-EQP-D-SETTING no="1119" code="W2977" enable="true" name="Cutter Knife Life Time(Down No Use)" minEnable="true" min="0" maxEnable="true" max="8000" />
+  </PLC-EQP-D-SETTINGS>
+  <PLC-ALARMS>
+	  <PLC-ALARM no="0" code="M0301" level="1" alarmEnable="true" actionEnable="false" desc="紧急停止" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="1" code="M0302" level="1" alarmEnable="true" actionEnable="false" desc="输送异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="2" code="M0303" level="1" alarmEnable="true" actionEnable="false" desc="电机过载" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="3" code="M0304" level="1" alarmEnable="true" actionEnable="false" desc="PLC电池电量过低,请及时更换" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="4" code="M0305" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗1-3滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="5" code="M0306" level="1" alarmEnable="true" actionEnable="false" desc="碱洗滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="6" code="M0307" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗4-6滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="7" code="M0308" level="1" alarmEnable="true" actionEnable="false" desc="预浸滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="8" code="M0309" level="1" alarmEnable="true" actionEnable="false" desc="棕化循环滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="9" code="M0310" level="1" alarmEnable="true" actionEnable="false" desc="棕化滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="10" code="M0311" level="1" alarmEnable="true" actionEnable="false" desc="酸洗/碱洗测速电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="11" code="M0312" level="1" alarmEnable="true" actionEnable="false" desc="止水洗,溢流水洗1-4滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="12" code="M0313" level="1" alarmEnable="true" actionEnable="false" desc="预浸/棕化测速电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="13" code="M0314" level="1" alarmEnable="true" actionEnable="false" desc="酸洗段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="14" code="M0315" level="1" alarmEnable="true" actionEnable="false" desc="碱洗段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="15" code="M0316" level="1" alarmEnable="true" actionEnable="false" desc="预浸段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="16" code="M0317" level="1" alarmEnable="true" actionEnable="false" desc="棕化段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="17" code="M0318" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="18" code="M0319" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="19" code="M0320" level="1" alarmEnable="true" actionEnable="false" desc="工业热水器段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="20" code="M0321" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1风机异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="21" code="M0322" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2风机异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="22" code="M0323" level="1" alarmEnable="true" actionEnable="false" desc="酸洗加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="23" code="M0324" level="1" alarmEnable="true" actionEnable="false" desc="碱洗加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="24" code="M0325" level="1" alarmEnable="true" actionEnable="false" desc="预浸加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="25" code="M0326" level="1" alarmEnable="true" actionEnable="false" desc="MCB跳脱或未合闸" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="26" code="M0327" level="1" alarmEnable="true" actionEnable="false" desc="超声波段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="27" code="M0328" level="1" alarmEnable="true" actionEnable="false" desc="超声波故障" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="28" code="M0329" level="1" alarmEnable="true" actionEnable="false" desc="超声波浸洗滤盖开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="29" code="M0330" level="1" alarmEnable="true" actionEnable="false" desc="棕化加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="30" code="M0331" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="31" code="M0332" level="1" alarmEnable="true" actionEnable="false" desc="热水器加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="32" code="M0333" level="1" alarmEnable="true" actionEnable="false" desc="止水洗加热漏电" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="33" code="M0334" level="1" alarmEnable="true" actionEnable="false" desc="酸洗/碱洗段机内有卡板" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="34" code="M0335" level="1" alarmEnable="true" actionEnable="false" desc="预浸/棕化段机内有卡板" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="35" code="M0336" level="1" alarmEnable="true" actionEnable="false" desc="止水洗段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="36" code="M0337" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗1段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="37" code="M0338" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗2段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="38" code="M0339" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="39" code="M0340" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4段机体超温" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="40" code="M0341" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗1过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="41" code="M0342" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗2过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="42" code="M0343" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗3过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="43" code="M0344" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗4过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="44" code="M0345" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗5过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="45" code="M0346" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗6过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="46" code="M0347" level="1" alarmEnable="true" actionEnable="false" desc="请向宇宙公司申请系统检测与启动" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="47" code="M0348" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗7过滤器压力异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="48" code="M0349" level="1" alarmEnable="true" actionEnable="false" desc="系统即将停机,请联系宇宙公司" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="49" code="M0350" level="1" alarmEnable="true" actionEnable="false" desc="酸洗液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="50" code="M0351" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗2液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="51" code="M0352" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗1液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="52" code="M0353" level="1" alarmEnable="true" actionEnable="false" desc="碱洗液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="53" code="M0354" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="54" code="M0355" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗4液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="55" code="M0356" level="1" alarmEnable="true" actionEnable="false" desc="预浸液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="56" code="M0357" level="1" alarmEnable="true" actionEnable="false" desc="棕化液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="57" code="M0358" level="1" alarmEnable="true" actionEnable="false" desc="止水洗液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="58" code="M0359" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗1液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="59" code="M0360" level="1" alarmEnable="true" actionEnable="false" desc="酸洗顶门或侧门开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="60" code="M0361" level="1" alarmEnable="true" actionEnable="false" desc="碱洗顶门或侧门开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="61" code="M0362" level="1" alarmEnable="true" actionEnable="false" desc="预浸顶门开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="62" code="M0363" level="1" alarmEnable="true" actionEnable="false" desc="棕化顶门开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="63" code="M0364" level="1" alarmEnable="true" actionEnable="false" desc="止水洗补水异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="64" code="M0365" level="1" alarmEnable="true" actionEnable="false" desc="超声波工作液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="65" code="M0366" level="1" alarmEnable="true" actionEnable="false" desc="超声波工作液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="66" code="M0367" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗2液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="67" code="M0368" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗3液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="68" code="M0369" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗5液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="69" code="M0370" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗6液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="70" code="M0371" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="71" code="M0372" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="72" code="M0373" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加缸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="73" code="M0374" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="74" code="M0375" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加缸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="75" code="M0376" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="76" code="M0377" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加缸液位超高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="77" code="M0378" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加缸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="78" code="M0379" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加缸液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="79" code="M0380" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加缸液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="80" code="M0381" level="1" alarmEnable="true" actionEnable="false" desc="棕化剂添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="81" code="M0382" level="1" alarmEnable="true" actionEnable="false" desc="棕化剂添加缸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="82" code="M0383" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="83" code="M0384" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加缸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="84" code="M0385" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="85" code="M0386" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加缸液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="86" code="M0387" level="1" alarmEnable="true" actionEnable="false" desc="预浸防溢盒液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="87" code="M0388" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药泵或定量盒液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="88" code="M0390" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药虹吸异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="89" code="M0391" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药定量盒高液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="90" code="M0392" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="91" code="M0393" level="1" alarmEnable="true" actionEnable="false" desc="请调整棕化排药定量盒排药量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="92" code="M0394" level="1" alarmEnable="true" actionEnable="false" desc="检查棕化排药管路和液位挚" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="93" code="M0399" level="1" alarmEnable="true" actionEnable="false" desc="硫酸补药泵或定量盒液位挚异常(酸洗)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="94" code="M0400" level="1" alarmEnable="true" actionEnable="false" desc="硫酸补药虹吸异常(酸洗)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="95" code="M0401" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加定量盒高液位挚异常(酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="96" code="M0402" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加定量盒气动阀异常(酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="97" code="M0403" level="1" alarmEnable="true" actionEnable="false" desc="请调整硫酸添加定量盒添加量(酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="98" code="M0404" level="1" alarmEnable="true" actionEnable="false" desc="Part A补药泵或定量盒液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="99" code="M0405" level="1" alarmEnable="true" actionEnable="false" desc="Part A添加虹吸异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="100" code="M0406" level="1" alarmEnable="true" actionEnable="false" desc="Part A添加定量盒高液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="101" code="M0407" level="1" alarmEnable="true" actionEnable="false" desc="Part A添加定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="102" code="M0408" level="1" alarmEnable="true" actionEnable="false" desc="请调整Part A添加定量盒添加量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="103" code="M0409" level="1" alarmEnable="true" actionEnable="false" desc="酸洗补药泵或定量盒液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="104" code="M0410" level="1" alarmEnable="true" actionEnable="false" desc="酸洗槽超低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="105" code="M0411" level="1" alarmEnable="true" actionEnable="false" desc="碱洗槽低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="106" code="M0412" level="1" alarmEnable="true" actionEnable="false" desc="碱洗槽超低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="107" code="M0413" level="1" alarmEnable="true" actionEnable="false" desc="预浸槽低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="108" code="M0414" level="1" alarmEnable="true" actionEnable="false" desc="预浸槽超低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="109" code="M0415" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加虹吸异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="110" code="M0416" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加定量盒高液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="111" code="M0417" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="112" code="M0418" level="1" alarmEnable="true" actionEnable="false" desc="请调整碱洗添加定量盒添加量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="113" code="M0419" level="1" alarmEnable="true" actionEnable="false" desc="预浸补药泵或定量盒液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="114" code="M0420" level="1" alarmEnable="true" actionEnable="false" desc="宗化槽低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="115" code="M0421" level="1" alarmEnable="true" actionEnable="false" desc="宗化槽超低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="116" code="M0422" level="1" alarmEnable="true" actionEnable="false" desc="酸洗槽低液位14天未报警，请检查！" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="117" code="M0425" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加虹吸异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="118" code="M0426" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加定量盒高液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="119" code="M0427" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="120" code="M0428" level="1" alarmEnable="true" actionEnable="false" desc="请调整预浸添加定量盒添加量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="121" code="M0429" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加缸液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="122" code="M0435" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加缸液位超高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="123" code="M0436" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药板长或板面积设定过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="124" code="M0437" level="1" alarmEnable="true" actionEnable="false" desc="Part A添加定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="125" code="M0438" level="1" alarmEnable="true" actionEnable="false" desc="请调整Part A添加定量盒添加量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="126" code="M0439" level="1" alarmEnable="true" actionEnable="false" desc="硫酸补药泵或定量盒液位挚异常(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="127" code="M0440" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加虹吸异常(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="128" code="M0441" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加定量盒高液位挚异常(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="129" code="M0442" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加定量盒气动阀异常(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="130" code="M0443" level="1" alarmEnable="true" actionEnable="false" desc="请调整硫酸添加定量盒添加量(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="131" code="M0444" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水补药泵或补药阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="132" code="M0445" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水添加定量盒液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="133" code="M0446" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水补药阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="134" code="M0447" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水添加阀或高液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="135" code="M0448" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水添加气动阀渗漏" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="136" code="M0449" level="1" alarmEnable="true" actionEnable="false" desc="双氧水补药泵或补药阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="137" code="M0450" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加定量盒液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="138" code="M0451" level="1" alarmEnable="true" actionEnable="false" desc="双氧水补药泵异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="139" code="M0452" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加阀或高液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="140" code="M0453" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加气动阀渗漏" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="141" code="M0454" level="1" alarmEnable="true" actionEnable="false" desc="酸洗定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="142" code="M0455" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加板长或板面积设定过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="143" code="M0456" level="1" alarmEnable="true" actionEnable="false" desc="预浸定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="144" code="M0457" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加板长或板面积设定过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="145" code="M0458" level="1" alarmEnable="true" actionEnable="false" desc="硫酸定量盒添加异常(酸洗)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="146" code="M0459" level="1" alarmEnable="true" actionEnable="false" desc="硫酸定量盒添加异常(棕化)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="147" code="M0461" level="1" alarmEnable="true" actionEnable="false" desc="棕化添加板长或板面积设定过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="148" code="M0462" level="1" alarmEnable="true" actionEnable="false" desc="Part A定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="149" code="M0463" level="1" alarmEnable="true" actionEnable="false" desc="棕化剂定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="150" code="M0465" level="1" alarmEnable="true" actionEnable="false" desc="双氧水定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="151" code="M0467" level="1" alarmEnable="true" actionEnable="false" desc="棕化DI水定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="152" code="M0469" level="1" alarmEnable="true" actionEnable="false" desc="棕化排药定量盒排药异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="153" code="M0471" level="1" alarmEnable="true" actionEnable="false" desc="放板间距过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="154" code="M0472" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加板长或板面积设定过小" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="155" code="M0473" level="1" alarmEnable="true" actionEnable="false" desc="碱洗定量盒添加异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="156" code="M0474" level="1" alarmEnable="true" actionEnable="false" desc="酸洗段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="157" code="M0480" level="1" alarmEnable="true" actionEnable="false" desc="电气系统故障,请联系宇宙公司" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="158" code="M0481" level="1" alarmEnable="true" actionEnable="false" desc="机组保养中" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="159" code="M0482" level="1" alarmEnable="true" actionEnable="false" desc="机组保养结束" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="160" code="M0280" level="1" alarmEnable="true" actionEnable="false" desc="强风吹干变频器故障" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="161" code="M0281" level="1" alarmEnable="true" actionEnable="false" desc="棕化变频器故障" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="162" code="M0292" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀11流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="163" code="M0293" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀11流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="164" code="M0294" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀12流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="165" code="M0295" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀12流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="166" code="M0296" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加缸液位超高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="167" code="M0297" level="1" alarmEnable="true" actionEnable="false" desc="止水洗暂存缸液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="168" code="M0298" level="1" alarmEnable="true" actionEnable="false" desc="入板电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="169" code="M0660" level="1" alarmEnable="true" actionEnable="false" desc="输送1被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="170" code="M0661" level="1" alarmEnable="true" actionEnable="false" desc="输送2被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="171" code="M0662" level="1" alarmEnable="true" actionEnable="false" desc="超声波浸洗被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="172" code="M0663" level="1" alarmEnable="true" actionEnable="false" desc="超声波振动1-3被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="173" code="M0664" level="1" alarmEnable="true" actionEnable="false" desc="超声波振动4-6被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="174" code="M0665" level="1" alarmEnable="true" actionEnable="false" desc="DI水阀(超声波浸洗)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="175" code="M0666" level="1" alarmEnable="true" actionEnable="false" desc="酸洗A被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="176" code="M0667" level="1" alarmEnable="true" actionEnable="false" desc="酸洗加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="177" code="M0668" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加(酸洗段)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="178" code="M0669" level="1" alarmEnable="true" actionEnable="false" desc="超声波振动7-9被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="179" code="M0670" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗1被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="180" code="M0671" level="1" alarmEnable="true" actionEnable="false" desc="超声波振动10-12被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="181" code="M0672" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗2被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="182" code="M0673" level="1" alarmEnable="true" actionEnable="false" desc="酸洗B被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="183" code="M0674" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗3被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="184" code="M0675" level="1" alarmEnable="true" actionEnable="false" desc="DI水阀(中压水洗3)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="185" code="M0676" level="1" alarmEnable="true" actionEnable="false" desc="碱洗A被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="186" code="M0677" level="1" alarmEnable="true" actionEnable="false" desc="碱洗B被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="187" code="M0678" level="1" alarmEnable="true" actionEnable="false" desc="碱洗加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="188" code="M0679" level="1" alarmEnable="true" actionEnable="false" desc="碱洗添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="189" code="M0680" level="1" alarmEnable="true" actionEnable="false" desc="风刀赶水被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="190" code="M0681" level="1" alarmEnable="true" actionEnable="false" desc="中继泵4被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="191" code="M0682" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗4被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="192" code="M0683" level="1" alarmEnable="true" actionEnable="false" desc="中继泵5被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="193" code="M0684" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗5被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="194" code="M0685" level="1" alarmEnable="true" actionEnable="false" desc="中继泵6被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="195" code="M0686" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗6被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="196" code="M0687" level="1" alarmEnable="true" actionEnable="false" desc="DI水阀(中压水洗6)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="197" code="M0688" level="1" alarmEnable="true" actionEnable="false" desc="预浸被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="198" code="M0689" level="1" alarmEnable="true" actionEnable="false" desc="预浸循环被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="199" code="M0690" level="1" alarmEnable="true" actionEnable="false" desc="预浸加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="200" code="M0691" level="1" alarmEnable="true" actionEnable="false" desc="预浸添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="201" code="M0692" level="1" alarmEnable="true" actionEnable="false" desc="棕化A被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="202" code="M0693" level="1" alarmEnable="true" actionEnable="false" desc="棕化B被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="203" code="M0694" level="1" alarmEnable="true" actionEnable="false" desc="棕化C被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="204" code="M0695" level="1" alarmEnable="true" actionEnable="false" desc="棕化循环被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="205" code="M0696" level="1" alarmEnable="true" actionEnable="false" desc="棕化加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="206" code="M0697" level="1" alarmEnable="true" actionEnable="false" desc="硫酸中央供药被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="207" code="M0698" level="1" alarmEnable="true" actionEnable="false" desc="碱洗DI水添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="208" code="M0699" level="1" alarmEnable="true" actionEnable="false" desc="预浸DI水添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="209" code="M0700" level="1" alarmEnable="true" actionEnable="false" desc="棕化剂添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="210" code="M0701" level="1" alarmEnable="true" actionEnable="false" desc="硫酸添加(棕化段)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="211" code="M0702" level="1" alarmEnable="true" actionEnable="false" desc="双氧水添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="212" code="M0703" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="213" code="M0704" level="1" alarmEnable="true" actionEnable="false" desc="止水洗被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="214" code="M0705" level="1" alarmEnable="true" actionEnable="false" desc="止水洗加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="215" code="M0706" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗1被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="216" code="M0707" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗1加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="217" code="M0708" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗2被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="218" code="M0709" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗2加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="219" code="M0710" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="220" code="M0711" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="221" code="M0712" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="222" code="M0713" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="223" code="M0714" level="1" alarmEnable="true" actionEnable="false" desc="DI水阀(溢流水洗4)被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="224" code="M0715" level="1" alarmEnable="true" actionEnable="false" desc="热水器加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="225" code="M0716" level="1" alarmEnable="true" actionEnable="false" desc="强风吹干1被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="226" code="M0717" level="1" alarmEnable="true" actionEnable="false" desc="强风吹干2被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="227" code="M0718" level="1" alarmEnable="true" actionEnable="false" desc="强风吹干3被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="228" code="M0719" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="229" code="M0720" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="230" code="M0721" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="231" code="M0722" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2加热被关闭" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="232" code="M0725" level="1" alarmEnable="true" actionEnable="false" desc="手动被开启" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="233" code="S0300" level="1" alarmEnable="true" actionEnable="false" desc="酸洗段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="234" code="S0301" level="1" alarmEnable="true" actionEnable="false" desc="碱洗段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="235" code="S0302" level="1" alarmEnable="true" actionEnable="false" desc="碱洗段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="236" code="S0303" level="1" alarmEnable="true" actionEnable="false" desc="预浸段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="237" code="S0304" level="1" alarmEnable="true" actionEnable="false" desc="预浸段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="238" code="S0305" level="1" alarmEnable="true" actionEnable="false" desc="棕化段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="239" code="S0306" level="1" alarmEnable="true" actionEnable="false" desc="棕化段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="240" code="S0307" level="1" alarmEnable="true" actionEnable="false" desc="棕化水刀数显流量计通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="241" code="S0308" level="1" alarmEnable="true" actionEnable="false" desc="输送变频器通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="242" code="S0309" level="1" alarmEnable="true" actionEnable="false" desc="强风吹干变频器通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="243" code="S0310" level="1" alarmEnable="true" actionEnable="false" desc="温控器通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="244" code="S0311" level="1" alarmEnable="true" actionEnable="false" desc="电表通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="245" code="S0312" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗2段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="246" code="S0313" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="247" code="S0314" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗3段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="248" code="S0315" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4段液位超低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="249" code="S0316" level="1" alarmEnable="true" actionEnable="false" desc="溢流水洗4段液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="250" code="S0317" level="1" alarmEnable="true" actionEnable="false" desc="PLC主从站通讯异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="251" code="S0318" level="1" alarmEnable="true" actionEnable="false" desc="酸洗液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="252" code="S0320" level="1" alarmEnable="true" actionEnable="false" desc="碱洗液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="253" code="S0321" level="1" alarmEnable="true" actionEnable="false" desc="预浸液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="254" code="S0322" level="1" alarmEnable="true" actionEnable="false" desc="棕化液位高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="255" code="S0323" level="1" alarmEnable="true" actionEnable="false" desc="放板机联机信号异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="256" code="S0324" level="1" alarmEnable="true" actionEnable="false" desc="收板机联机信号异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="257" code="S0325" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(止水洗)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="258" code="S0327" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(中压水洗6)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="259" code="S0328" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(溢流水洗4),请关闭工业热水器" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="260" code="S0329" level="1" alarmEnable="true" actionEnable="false" desc="导电率信号异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="261" code="S0330" level="1" alarmEnable="true" actionEnable="false" desc="超声波浸洗液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="262" code="S0331" level="1" alarmEnable="true" actionEnable="false" desc="中压水洗6出板电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="263" code="S0332" level="1" alarmEnable="true" actionEnable="false" desc="出板电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="264" code="S0333" level="1" alarmEnable="true" actionEnable="false" desc="机组启动电眼异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="265" code="S0334" level="1" alarmEnable="true" actionEnable="false" desc="预浸循环未开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="266" code="S0335" level="1" alarmEnable="true" actionEnable="false" desc="棕化循环未开" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="267" code="S0336" level="1" alarmEnable="true" actionEnable="false" desc="酸洗段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="268" code="S0337" level="1" alarmEnable="true" actionEnable="false" desc="酸洗段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="269" code="S0338" level="1" alarmEnable="true" actionEnable="false" desc="碱洗段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="270" code="S0339" level="1" alarmEnable="true" actionEnable="false" desc="碱洗段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="271" code="S0340" level="1" alarmEnable="true" actionEnable="false" desc="预浸段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="272" code="S0341" level="1" alarmEnable="true" actionEnable="false" desc="预浸段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="273" code="S0342" level="1" alarmEnable="true" actionEnable="false" desc="棕化段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="274" code="S0343" level="1" alarmEnable="true" actionEnable="false" desc="棕化段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="275" code="S0344" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="276" code="S0345" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干1段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="277" code="S0346" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2段温度低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="278" code="S0347" level="1" alarmEnable="true" actionEnable="false" desc="热风吹干2段温度高" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="279" code="S0348" level="1" alarmEnable="true" actionEnable="false" desc="热风1风压检测异常信号" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="280" code="S0349" level="1" alarmEnable="true" actionEnable="false" desc="热风2风压检测异常信号" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="281" code="S0350" level="1" alarmEnable="true" actionEnable="false" desc="PC软件未开启或通讯异常,数据无法记录" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="282" code="S0351" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加虹吸异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="283" code="S0352" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加定量盒高液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="284" code="S0353" level="1" alarmEnable="true" actionEnable="false" desc="酸洗添加定量盒气动阀异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="285" code="S0354" level="1" alarmEnable="true" actionEnable="false" desc="请调整酸洗添加定量盒添加量" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="286" code="S0355" level="1" alarmEnable="true" actionEnable="false" desc="碱洗补药泵或定量盒液位挚异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="287" code="S0356" level="1" alarmEnable="true" actionEnable="false" desc="预浸水盒液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="288" code="S0357" level="1" alarmEnable="true" actionEnable="false" desc="棕化水盒液位低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="289" code="S0358" level="1" alarmEnable="true" actionEnable="false" desc="棕化水盒液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="290" code="S0359" level="1" alarmEnable="true" actionEnable="false" desc="预浸水盒液位制异常" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="291" code="S0360" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀1流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="292" code="S0361" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀1流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="293" code="S0362" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀2流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="294" code="S0363" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀2流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="295" code="S0364" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀3流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="296" code="S0365" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀3流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="297" code="S0366" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀4流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="298" code="S0367" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀4流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="299" code="S0368" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀5流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="300" code="S0369" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀5流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="301" code="S0370" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀6流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="302" code="S0371" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀6流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="303" code="S0372" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀7流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="304" code="S0373" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀7流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="305" code="S0374" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀8流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="306" code="S0375" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀8流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="307" code="S0376" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(超声波浸洗)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="308" code="S0377" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(止水洗1)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="309" code="S0378" level="1" alarmEnable="true" actionEnable="false" desc="DI水流量异常(中压水洗3)" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="310" code="S0379" level="1" alarmEnable="true" actionEnable="false" desc="机组保养中" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="311" code="S0380" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀9流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="312" code="S0381" level="1" alarmEnable="true" actionEnable="false" desc="棕化下水刀9流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="313" code="S0382" level="1" alarmEnable="true" actionEnable="false" desc="棕化上水刀10流量低" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="314" code="S0384" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药泵或补药阀异常（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="315" code="S0385" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加定量盒液位制异常（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="316" code="S0386" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药阀异常（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="317" code="S0387" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加阀或高液位制异常（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="318" code="S0388" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加气动阀渗漏（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="319" code="S0389" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加板长或板面积设定过小（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="320" code="S0390" level="1" alarmEnable="true" actionEnable="false" desc="DI水定量盒添加异常（酸洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="321" code="S0391" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药泵或补药阀异常（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="322" code="S0392" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加定量盒液位制异常（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="323" code="S0393" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药阀异常（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="324" code="S0394" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加阀或高液位制异常（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="325" code="S0395" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加气动阀渗漏（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="326" code="S0396" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加板长或板面积设定过小（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="327" code="S0397" level="1" alarmEnable="true" actionEnable="false" desc="DI水定量盒添加异常（碱洗）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="328" code="S0398" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药泵或补药阀异常（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="329" code="S0399" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加定量盒液位制异常（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="330" code="S0400" level="1" alarmEnable="true" actionEnable="false" desc="DI水补药阀异常（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="331" code="S0401" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加阀或高液位制异常（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="332" code="S0402" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加气动阀渗漏（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="333" code="S0403" level="1" alarmEnable="true" actionEnable="false" desc="DI水添加板长或板面积设定过小（预浸）" cause="" troubleShooting="" image="" result="0" />
+	  <PLC-ALARM no="334" code="S0404" level="1" alarmEnable="true" actionEnable="false" desc="DI水定量盒添加异常（预浸）" cause="" troubleShooting="" image="" result="0" />
+  </PLC-ALARMS>
+</PLC-CONFIG>

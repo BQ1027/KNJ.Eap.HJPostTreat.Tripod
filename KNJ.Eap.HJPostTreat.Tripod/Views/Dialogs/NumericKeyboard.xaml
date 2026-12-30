@@ -1,0 +1,73 @@
+<Window x:Class="KNJ.Eap.HJPostTreat.Tripod.Views.Dialogs.NumericKeyboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="數字鍵盤"
+        WindowStartupLocation="Manual"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        Topmost="True">
+
+    <Window.Resources>
+        <Style x:Key="NumKeyStyle" TargetType="Button">
+            <Setter Property="FontSize" Value="28" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Width" Value="95" />
+            <Setter Property="Height" Value="70" />
+            <Setter Property="Margin" Value="4" />
+            <Setter Property="Background" Value="#ECEFF1" />
+            <Setter Property="Foreground" Value="#333333" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="BorderBrush" Value="#CCCCCC" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center" />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Border Background="White"
+            BorderBrush="#34495E"
+            BorderThickness="2"
+            CornerRadius="8"
+            Padding="20">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- 按鍵區域 -->
+            <UniformGrid Grid.Row="0"
+                         Columns="3"
+                         Rows="5">
+                <Button Content="7" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="8" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="9" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="4" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="5" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="6" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="1" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="2" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="3" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="." Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="0" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="_" Style="{StaticResource NumKeyStyle}" Click="NumKey_Click" />
+                <Button Content="⌫" Style="{StaticResource NumKeyStyle}" Background="#E74C3C" Foreground="White" Click="Delete_Click" />
+                <Button Content="↵" Style="{StaticResource NumKeyStyle}" Background="#2196F3" Foreground="White" Click="Confirm_Click" />
+                <Button Content="取消" Style="{StaticResource NumKeyStyle}" Background="#95A5A6" Foreground="White" Click="Cancel_Click" />
+            </UniformGrid>
+        </Grid>
+    </Border>
+</Window>

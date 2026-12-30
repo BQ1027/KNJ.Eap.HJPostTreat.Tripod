@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MT2AM8-CONFIG>
+  <AMX-TYPES>
+    <AMX-TYPE AmxId="0" Desc="前線速模塊" IP="192.168.2.12" Port="502" Coefficient="0.002" Enable="Y" />
+    <AMX-TYPE AmxId="1" Desc="后線速模塊" IP="192.168.1.101" Port="502" Coefficient="0.002" Enable="Y" />
+  </AMX-TYPES>
+  <CHANNELS>
+    <CHANNEL ChannelId="0" AmxId="0" Tag="Etch_Speed" Desc="蝕刻線速" SettingAddress="0" ActualAddress="0" Enable="Y" />
+    <CHANNEL ChannelId="1" AmxId="0" Tag="Strip_Speed" Desc="去膜線速" SettingAddress="1" ActualAddress="1" Enable="Y" />
+    <CHANNEL ChannelId="2" AmxId="0" Tag="" Desc="" SettingAddress="2" ActualAddress="2" Enable="N" />
+    <CHANNEL ChannelId="3" AmxId="0" Tag="" Desc="" SettingAddress="3" ActualAddress="3" Enable="N" />
+    <CHANNEL ChannelId="0" AmxId="1" Tag="Develop_Speed" Desc="顯影線速" SettingAddress="0" ActualAddress="0" Enable="Y" />
+    <CHANNEL ChannelId="1" AmxId="1" Tag="" Desc="" SettingAddress="1" ActualAddress="1" Enable="N" />
+    <CHANNEL ChannelId="2" AmxId="1" Tag="" Desc="" SettingAddress="2" ActualAddress="2" Enable="N" />
+    <CHANNEL ChannelId="3" AmxId="1" Tag="" Desc="" SettingAddress="3" ActualAddress="3" Enable="N" />
+  </CHANNELS>
+</MT2AM8-CONFIG>

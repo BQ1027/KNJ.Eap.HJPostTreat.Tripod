@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<RULE-CONFIG xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<!-- 规则说明 -->
+    <Description>
+      三菱FX系列PLC通过北辰模块Modbus协议访问时的地址映射规则
+    </Description>
+    
+    <!-- 规则计算公式 -->
+    <MAPS>
+        <MAP Prefix="Y" MinNum="0" ModbusFunction="01" Formula="m+0" Octal="Y" />
+        <MAP Prefix="M" MinNum="8000" ModbusFunction="01" Formula="m+5000" />
+        <MAP Prefix="M" MinNum="0" MaxNum="7999" ModbusFunction="01" Formula="m+10000" />
+        <MAP Prefix="T" MinNum="0" ModbusFunction="01" Formula="m+6000" />
+        <MAP Prefix="C" MinNum="0" ModbusFunction="01" Formula="m+7000" />
+        <MAP Prefix="S" MinNum="0" ModbusFunction="01" Formula="m+30000" />
+        <MAP Prefix="X" MinNum="0" ModbusFunction="02" Formula="m+0" Octal="Y" />
+        <MAP Prefix="T" MinNum="0" ModbusFunction="03" Formula="m+0" />
+        <MAP Prefix="C" MinNum="200" ModbusFunction="03" Formula="(m-200)*2+1200" />
+        <MAP Prefix="C" MinNum="0" MaxNum="199" ModbusFunction="03" Formula="m+1000" />
+        <MAP Prefix="D" MinNum="8000" ModbusFunction="03" Formula="m+1300" />
+        <MAP Prefix="D" MinNum="0" MaxNum="7999" ModbusFunction="03" Formula="m+2000" />
+        <MAP Prefix="R" MinNum="0" ModbusFunction="03" Formula="m+20000" />
+    </MAPS>
+
+
+
+</RULE-CONFIG>
