@@ -38,7 +38,7 @@ namespace knj.Services
                 if (lampCode == _lastLampCode) return;
                 _lastLampCode = lampCode;
 
-                if (Global.secsClient == null || !Global.secsClient.connectedFlagSecs) return;
+                if (Global.secsClient?.IsOnline != true) return;
 
                 string dateTime = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss");
                 string ip = GetLocalIP();

@@ -86,44 +86,7 @@ namespace knj.Services
                     );
                     Global.secsClient.S2F41Received += OnS2F41Received;
 
-                    LogUtil.Info("SECS连接已启动");
-
-                    Task.Run(() =>
-                    {
-                        try
-                        {
-                            Thread.Sleep(2000);
-
-                            string initMsg = "S1F13$Connect;";
-                            LogUtil.Info("发送建立通信请求: S1F13");
-                            string reply1 = Global.secsClient.SendWithReply(initMsg);
-
-                            if (!string.IsNullOrEmpty(reply1))
-                                LogUtil.Info($"收到 S1F13 回复: {reply1}");
-                            else
-                                LogUtil.Warn("S1F13 未收到回复");
-
-                            Thread.Sleep(10000);
-
-                            string s1f1Msg = "S1F1$HI;";
-                            LogUtil.Info("发送问候报文: S1F1");
-                            string reply2 = Global.secsClient.SendWithReply(s1f1Msg);
-
-                            if (!string.IsNullOrEmpty(reply2))
-                            {
-                                LogUtil.Info($"收到 S1F1 回复: {reply2}");
-                                LogUtil.Info("SECS通信确认成功");
-                            }
-                            else
-                            {
-                                LogUtil.Warn("S1F1 未收到回复");
-                            }
-                        }
-                        catch (Exception ex)
-                        {
-                            LogUtil.Error("SECS初始化报文发送失败", ex);
-                        }
-                    });
+                    LogUtil.Info("SECS连接已启动（TCP连通后自动握手）");
                 }
                 else
                 {
@@ -165,11 +128,11 @@ namespace knj.Services
             ProgressChanged?.Invoke(progress, status, detail);
         }
 
-        private void OnS2F41Received(object sender, S2F41ReceivedEventArgs e)
+        private async void OnS2F41Received(object? sender, S2F41ReceivedEventArgs e)
         {
             try
             {
-                System.Windows.Application.Current.Dispatcher.Invoke(() =>
+                await System.Windows.Application.Current.Dispatcher.InvokeAsync(() =>
                 {
                     var result = MessageConfirmDialog.Show(
                         e.DeviceCode, e.ParamCode, e.ParamValue);

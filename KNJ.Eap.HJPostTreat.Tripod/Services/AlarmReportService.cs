@@ -41,7 +41,7 @@ namespace knj.Services
                 _alarmDao.SaveAlarm(alarm.Code, alarm.Description, switchText);
 
                 // 2. SECS上报 S5F01（安灯模式下禁止上报）
-                if (Global.secsClient != null && Global.secsClient.connectedFlagSecs
+                if (Global.secsClient?.IsOnline == true
                     && SysConfig.AlarmReportEnable == "1"
                     && _andonDao.CheckActiveAnDon() == "inactive")
                 {

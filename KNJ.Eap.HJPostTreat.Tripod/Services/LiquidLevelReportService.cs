@@ -47,7 +47,7 @@ namespace knj.Services
         {
             try
             {
-                if (Global.secsClient == null || !Global.secsClient.connectedFlagSecs) return;
+                if (Global.secsClient?.IsOnline != true) return;
 
                 foreach (var item in _status.LiquidLevels)
                     ReportLevel(item);
@@ -64,7 +64,7 @@ namespace knj.Services
         {
             try
             {
-                if (Global.secsClient == null || !Global.secsClient.connectedFlagSecs) return;
+                if (Global.secsClient?.IsOnline != true) return;
 
                 string state = item.IsActive ? "1" : "0";
                 string dateTime = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss");

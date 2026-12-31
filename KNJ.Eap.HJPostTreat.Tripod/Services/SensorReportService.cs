@@ -26,7 +26,7 @@ namespace knj.Services
         {
             try
             {
-                if (Global.secsClient == null || !Global.secsClient.connectedFlagSecs) return;
+                if (Global.secsClient?.IsOnline != true) return;
 
                 string state = sensor.IsActive ? "1" : "0";
                 string dateTime = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss");

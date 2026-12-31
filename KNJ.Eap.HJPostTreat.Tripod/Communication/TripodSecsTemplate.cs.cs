@@ -1,6 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Net;
 using System.Text;
 using System.Threading.Tasks;
@@ -25,26 +23,36 @@ namespace knj.Communication
     {
         public string eqpId = "EAP";
 
-        public SimpleAsyncTcpClient tcpClient;
+        public SimpleAsyncTcpClient? tcpClient;
 
         private readonly SecsMessageRecordDao _secsLogDao = new();
 
-        public bool connectedFlagSecs = false;
+        public volatile bool connectedFlagSecs = false;
         public bool readSuccessFlagSecs = true;
-        private bool reConnectedSecsFlag = true; // 是否需要重连
-        private string ipAddress;
-        private int port;
-        static string preClientLog = "";
+        private readonly string _ipAddress;
+        private readonly int _port;
+        private readonly object _connectionLock = new();
+        private volatile bool _handshakeCompleted;
+        private bool _onlineConfirmationRequested;
+        private string? _expectedHandshakeReply;
+        private TaskCompletionSource<bool>? _handshakeReply;
+        private TaskCompletionSource<string?>? _pendingReply;
+
+        private const int ConnectReplyTimeoutMs = 5000;
+        private const int OnlineReplyTimeoutMs = 3000;
+        private const int HandshakeRetryMs = 3000;
+
+        public bool IsOnline => _handshakeCompleted;
 
         // 添加连接状态变化事件
-        public event EventHandler<bool> ConnectionStatusChanged;
+        public event EventHandler<bool>? ConnectionStatusChanged;
         // 添加收到消息事件
-        public event EventHandler<S2F41ReceivedEventArgs> S2F41Received;
+        public event EventHandler<S2F41ReceivedEventArgs>? S2F41Received;
 
         public TripodSecsTemplate(string ip, int port)
         {
-            this.ipAddress = ip;
-            this.port = port;
+            _ipAddress = ip;
+            _port = port;
             ConnectToSecs(ip, port);
         }
 
@@ -68,7 +76,7 @@ namespace knj.Communication
         /// <summary>
         /// 记录Secs错误日志：写后台log + 写数据库，不触发UI
         /// </summary>
-        private void LogSecsError(string message, Exception ex = null)
+        private void LogSecsError(string message, Exception? ex = null)
         {
             if (ex != null)
                 LogUtil.Error($"[{eqpId}] {message}", ex);
@@ -87,49 +95,42 @@ namespace knj.Communication
 
 
         /// <summary>
-        /// 连接SECS服务器（无限重连，阻塞直到连接成功）
+        /// 启动 TCP 连接，连通后由连接事件启动握手。
         /// </summary>
         /// <param name="secsIP">服务器IP</param>
         /// <param name="port">端口</param>
-        /// <returns>连接是否成功</returns>
+        /// <returns>连接是否已启动</returns>
         public bool ConnectToSecs(string secsIP, int port)
         {
             int retry = 0;
             while (true)
             {
+                SimpleAsyncTcpClient? client = null;
                 try
                 {
-                    if (tcpClient == null)
+                    lock (_connectionLock)
                     {
-                        //获取IP
-                        IPAddress ip = IPAddress.Parse(secsIP.Trim());
+                        if (tcpClient != null) return true;
 
-                        tcpClient = new SimpleAsyncTcpClient(secsIP, port);
-                        tcpClient.Encoding = Encoding.UTF8;
-
-                        //与服务器的连接发生异常事件
-                        tcpClient.ServerExceptionOccurred +=
-                          new EventHandler<TcpServerExceptionOccurredEventArgs>(secs_ServerExceptionOccurred);
-                        //与服务器的连接已建立事件
-                        tcpClient.ServerConnected +=
-                          new EventHandler<TcpServerConnectedEventArgs>(secs_ServerConnected);
-                        //与服务器的连接已断开事件
-                        tcpClient.ServerDisconnected +=
-                          new EventHandler<TcpServerDisconnectedEventArgs>(secs_ServerDisconnected);
-                        //收到服务器的消息事件
-                        tcpClient.DatagramReceived +=
-                          new EventHandler<TcpDatagramReceivedEventArgs<byte[]>>(secs_DatagramReceived);
+                        client = new SimpleAsyncTcpClient(IPAddress.Parse(secsIP.Trim()), port)
+                        {
+                            Encoding = Encoding.UTF8
+                        };
+                        client.ServerExceptionOccurred += secs_ServerExceptionOccurred;
+                        client.ServerConnected += secs_ServerConnected;
+                        client.ServerDisconnected += secs_ServerDisconnected;
+                        client.DatagramReceived += (_, e) => HandleDatagram(client, e.Datagram);
+                        tcpClient = client;
                     }
-                    //启动客户端
-                    tcpClient.Connect();
-                    retry = 0;   // 连上后重置计数
+
+                    client.Connect();
                     return true;
                 }
                 catch (Exception ex)
                 {
                     LogSecsError($"SECS连接失败: {ex.Message}");
-                    tcpClient?.Dispose();
-                    tcpClient = null;
+                    if (client != null && ResetConnection(client))
+                        client.Dispose();
 
                     retry++;
                     int delay = Math.Min(retry, 30); // 1s, 2s, 3s... 最大30s
@@ -143,7 +144,7 @@ namespace knj.Communication
         /// <summary>
         /// SECS服务器异常事件处理
         /// </summary>
-        private void secs_ServerExceptionOccurred(object sender, TcpServerExceptionOccurredEventArgs e)
+        private void secs_ServerExceptionOccurred(object? sender, TcpServerExceptionOccurredEventArgs e)
         {
             LogSecsError($"SECS TCP客户端异常: {e.Exception.Message}");
             LogSecsError("SECS TCP客户端异常", e.Exception);
@@ -152,64 +153,178 @@ namespace knj.Communication
         /// <summary>
         /// SECS服务器连接成功事件处理
         /// </summary>
-        private void secs_ServerConnected(object sender, TcpServerConnectedEventArgs e)
+        private void secs_ServerConnected(object? sender, TcpServerConnectedEventArgs e)
         {
+            if (sender is not SimpleAsyncTcpClient client) return;
+            lock (_connectionLock)
+            {
+                if (client != tcpClient) return;
+                _handshakeCompleted = false;
+                _onlineConfirmationRequested = false;
+                connectedFlagSecs = true;
+            }
+
             LogSecs("连接成功");
-            connectedFlagSecs = true;
             ConnectionStatusChanged?.Invoke(this, true);
+
+            // TCP 客户端在连接事件返回后开始接收，握手在后台等待应答。
+            _ = Task.Run(() => HandshakeAsync(client));
         }
 
         /// <summary>
         /// SECS服务器断开连接事件处理
         /// </summary>
-        private void secs_ServerDisconnected(object sender, TcpServerDisconnectedEventArgs e)
+        private void secs_ServerDisconnected(object? sender, TcpServerDisconnectedEventArgs e)
         {
-            tcpClient?.Dispose();
-            tcpClient = null;
-            connectedFlagSecs = false;
-            ConnectionStatusChanged?.Invoke(this, false);
+            if (sender is not SimpleAsyncTcpClient client || !ResetConnection(client)) return;
 
-            if (reConnectedSecsFlag)
+            client.Dispose();
+            ConnectionStatusChanged?.Invoke(this, false);
+            LogSecs("连接关闭，10秒后尝试重连");
+            _ = Task.Run(async () =>
             {
-                LogSecs("连接关闭,10秒后尝试重连");
-                for (int i = 0; i < 10; i++)
-                {
-                    if (reConnectedSecsFlag)
-                    {
-                        Thread.Sleep(1000);
-                    }
-                    else
-                    {
-                        break;
-                    }
-                }
-                if (reConnectedSecsFlag)
-                {
-                    ConnectToSecs(ipAddress.ToString(), port);
-                }
-            }
-            else
+                await Task.Delay(TimeSpan.FromSeconds(10));
+                ConnectToSecs(_ipAddress, _port);
+            });
+        }
+
+        private bool ResetConnection(SimpleAsyncTcpClient client)
+        {
+            lock (_connectionLock)
             {
-                LogSecs(preClientLog + "连接主动断开");
+                if (client != tcpClient) return false;
+
+                connectedFlagSecs = false;
+                _handshakeCompleted = false;
+                _onlineConfirmationRequested = false;
+                tcpClient = null;
+                _handshakeReply?.TrySetResult(false);
+                _handshakeReply = null;
+                _expectedHandshakeReply = null;
+                _pendingReply?.TrySetResult(null);
+                _pendingReply = null;
+                return true;
             }
         }
 
-        private void secs_DatagramReceived(object sender, TcpDatagramReceivedEventArgs<byte[]> e)
+        private async Task HandshakeAsync(SimpleAsyncTcpClient client)
+        {
+            while (IsHandshaking(client))
+            {
+                bool connected = await SendHandshakeStepAsync(client, "S1F13$ConnectRequest;", "S1F14", ConnectReplyTimeoutMs);
+                if (connected && await SendHandshakeStepAsync(client, "S1F1$HI;", "S1F2", OnlineReplyTimeoutMs))
+                    return;
+
+                if (!IsHandshaking(client)) return;
+                LogSecs($"SECS握手未完成，{HandshakeRetryMs / 1000}秒后重试");
+                await Task.Delay(HandshakeRetryMs);
+            }
+        }
+
+        private bool IsHandshaking(SimpleAsyncTcpClient client)
+        {
+            lock (_connectionLock)
+                return client == tcpClient && connectedFlagSecs && !_handshakeCompleted;
+        }
+
+        private async Task<bool> SendHandshakeStepAsync(SimpleAsyncTcpClient client, string request, string replyHeader, int timeoutMs)
+        {
+            var reply = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            try
+            {
+                lock (_connectionLock)
+                {
+                    if (client != tcpClient || !connectedFlagSecs || _handshakeCompleted) return false;
+
+                    _expectedHandshakeReply = replyHeader;
+                    _handshakeReply = reply;
+                    client.Send(Encoding.UTF8.GetBytes(request));
+                    if (replyHeader == "S1F2")
+                        _onlineConfirmationRequested = true;
+                }
+
+                LogSecs($"SECS --> {request}");
+                return await reply.Task.WaitAsync(TimeSpan.FromMilliseconds(timeoutMs));
+            }
+            catch (TimeoutException)
+            {
+                LogSecsError($"等待握手回复 {replyHeader} 超时（{timeoutMs}ms）");
+                return false;
+            }
+            catch (Exception ex)
+            {
+                LogSecsError($"发送握手请求失败 {request}", ex);
+                return false;
+            }
+            finally
+            {
+                lock (_connectionLock)
+                {
+                    if (ReferenceEquals(_handshakeReply, reply))
+                    {
+                        _handshakeReply = null;
+                        _expectedHandshakeReply = null;
+                    }
+                }
+            }
+        }
+
+        private void HandleDatagram(SimpleAsyncTcpClient client, byte[] datagram)
         {
             try
             {
-                string message = Encoding.UTF8.GetString(e.Datagram);
+                string message = Encoding.UTF8.GetString(datagram);
+                string[] parts = message.Trim().TrimEnd(';').Split('$');
+                int headerIndex = IPAddress.TryParse(parts[0], out _) && parts.Length > 1 ? 1 : 0;
+                string header = parts[headerIndex].Trim().ToUpperInvariant();
+
+                if (header == "S1F3")
+                    ReplyS1F4(client);
+
                 LogSecs($"SECS <== {message}");
 
-                if (message.StartsWith("S2F41"))
+                bool online = false;
+                lock (_connectionLock)
                 {
-                    ParseAndRaiseS2F41(message);
+                    if (client != tcpClient || !connectedFlagSecs) return;
+
+                    string status = parts.Length > headerIndex + 1
+                        ? parts[headerIndex + 1].Trim().ToUpperInvariant()
+                        : "";
+                    switch (header)
+                    {
+                        case "S1F14":
+                            if (_expectedHandshakeReply == "S1F14")
+                                _handshakeReply?.TrySetResult(status == "OK");
+                            else if (status == "NG")
+                                _handshakeReply?.TrySetResult(false);
+                            break;
+                        case "S1F2":
+                            if (_onlineConfirmationRequested && (status is "ONLINE" or "OK"))
+                            {
+                                online = !_handshakeCompleted;
+                                _handshakeCompleted = true;
+                                if (_expectedHandshakeReply == "S1F2")
+                                    _handshakeReply?.TrySetResult(true);
+                            }
+                            else if (_expectedHandshakeReply == "S1F2")
+                            {
+                                _handshakeReply?.TrySetResult(false);
+                            }
+                            break;
+                        case "S1F3":
+                        case "S2F41":
+                            break;
+                        default:
+                            _pendingReply?.TrySetResult(message);
+                            break;
+                    }
                 }
-                else if (HasHeader(message, "S1F3"))
-                {
-                    // 设备状态查询：回复当前设备状态
-                    ReplyS1F4();
-                }
+
+                if (online)
+                    LogSecs("SECS握手完成，EAP已确认在线");
+                if (header == "S2F41")
+                    ParseAndRaiseS2F41(message, parts, headerIndex);
             }
             catch (Exception ex)
             {
@@ -220,11 +335,11 @@ namespace knj.Communication
         /// <summary>
         /// 向SECS发送消息并等待回复
         /// </summary>
-        /// <param name="id">消息ID</param>
         /// <param name="msg">消息内容</param>
         /// <returns>回复内容</returns>
-        public string SendWithReply(string msg)
+        public string? SendWithReply(string msg)
         {
+            var reply = new TaskCompletionSource<string?>(TaskCreationOptions.RunContinuationsAsynchronously);
             try
             {
                 if (!msg.StartsWith("S"))
@@ -242,27 +357,50 @@ namespace knj.Communication
                     LogSecs($"消息不含$");
                     return "not send";
                 }
+                int timeoutMs;
+                lock (_connectionLock)
+                {
+                    var client = tcpClient;
+                    if (!connectedFlagSecs || !_handshakeCompleted || client == null || _pendingReply != null)
+                        return null;
+
+                    _pendingReply = reply;
+                    timeoutMs = client.T3;
+                    client.Send(Encoding.UTF8.GetBytes(msg));
+                }
+
                 LogSecs($"SECS --> {msg}");
-                if (connectedFlagSecs && tcpClient != null)
+                if (!reply.Task.Wait(timeoutMs))
                 {
-                    string reply = tcpClient.SendWithReply(1, msg);
-                    LogSecs($"SECS <-- {reply ?? "未接收到返回值"}");
-                    return reply;
+                    LogSecsError($"等待SECS业务回复超时 {msg}");
+                    return null;
                 }
-                else
-                {
-                    LogSecsError("SECS消息发送失败,原因:连接已断开");
-                }
+
+                string? response = reply.Task.Result;
+                LogSecs($"SECS <-- {response ?? "未接收到返回值"}");
+                return response;
             }
             catch (Exception ex)
             {
-                LogSecsError("发送SECSClient失败");
-                LogSecsError($"发送SECS信息失败: Message => {msg}", ex);
+                LogSecsError($"发送SECS信息失败 {msg}", ex);
+                return null;
             }
-            return null;
+            finally
+            {
+                lock (_connectionLock)
+                {
+                    if (ReferenceEquals(_pendingReply, reply))
+                        _pendingReply = null;
+                }
+            }
         }
 
         public string SendWithoutReply(string msg)
+        {
+            return SendWithoutReplyCore(msg, requireHandshake: true);
+        }
+
+        private string SendWithoutReplyCore(string msg, bool requireHandshake)
         {
             try
             {
@@ -282,17 +420,15 @@ namespace knj.Communication
                     return "not send";
                 }
 
-                LogSecs($"SECS --> {msg}");
-
-                if (connectedFlagSecs && tcpClient != null)
+                lock (_connectionLock)
                 {
-                    // 使用UTF8编码发送，不等待回复
+                    if (!connectedFlagSecs || tcpClient == null || (requireHandshake && !_handshakeCompleted))
+                        return "not send";
+
                     tcpClient.Send(Encoding.UTF8.GetBytes(msg));
                 }
-                else
-                {
-                    LogSecsError("SECS消息发送失败,原因:连接已断开");
-                }
+
+                LogSecs($"SECS --> {msg}");
                 return msg;
             }
             catch (Exception ex)
@@ -302,17 +438,14 @@ namespace knj.Communication
             }
         }
 
-        private void ParseAndRaiseS2F41(string message)
+        private void ParseAndRaiseS2F41(string message, string[] parts, int headerIndex)
         {
             try
             {
-                string msg = message.TrimEnd(';');
-                string[] parts = msg.Split('$');
-
                 // 报文格式：S2F41$設備代碼$參數代碼$參數值;
-                string deviceCode = parts.Length > 1 ? parts[1] : "";
-                string paramCode = parts.Length > 2 ? parts[2] : "";
-                string paramValue = parts.Length > 3 ? parts[3] : "";
+                string deviceCode = parts.Length > headerIndex + 1 ? parts[headerIndex + 1] : "";
+                string paramCode = parts.Length > headerIndex + 2 ? parts[headerIndex + 2] : "";
+                string paramValue = parts.Length > headerIndex + 3 ? parts[headerIndex + 3] : "";
 
                 LogSecs($"收到S2F41: DeviceCode={deviceCode}, ParamCode={paramCode}, ParamValue={paramValue}");
 
@@ -330,21 +463,18 @@ namespace knj.Communication
             }
         }
 
-        /// <summary>判断报文是否包含指定 SxFy 报文头（兼容带/不带 設備IP$ 前缀）</summary>
-        private static bool HasHeader(string message, string header)
-        {
-            string[] parts = message.Split('$');
-            return parts.Any(p => p.Equals(header, StringComparison.OrdinalIgnoreCase));
-        }
-
         /// <summary>
         /// 回复设备状态查询：S1F4$狀態代碼
         /// 按三色灯推导：紅=006 Others、綠=003 Run、黃=001 IDLE
         /// </summary>
-        private void ReplyS1F4()
+        private void ReplyS1F4(SimpleAsyncTcpClient client)
         {
             string code = GetEqpStatusCode();
-            SendWithoutReply($"S1F4${code};");
+            lock (_connectionLock)
+            {
+                if (client != tcpClient || !connectedFlagSecs) return;
+                client.Send(Encoding.UTF8.GetBytes($"S1F4${code};"));
+            }
             LogSecs($"S1F3 收到设备状态查询，回复 S1F4: {code}");
         }
 
@@ -365,7 +495,7 @@ namespace knj.Communication
         public string S2F42(string deviceCode, string paramCode, string employeeId, int result)
         {
             string sendMsg = $"S2F42${deviceCode}${paramCode}${employeeId}${result};";
-            return SendWithoutReply(sendMsg);
+            return SendWithoutReplyCore(sendMsg, requireHandshake: false);
         }
 
         /// <summary>
@@ -404,7 +534,7 @@ namespace knj.Communication
         /// </summary>
         /// <param name="msg">消息内容</param>
         /// <returns></returns>
-        public string S15F29(string msg)
+        public string? S15F29(string msg)
         {
             string sendMsg = $"S15F29{msg}";
             return SendWithReply(sendMsg);
